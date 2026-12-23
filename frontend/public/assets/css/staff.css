@@ -1,0 +1,179 @@
+/* =============================================================
+   STAFF · estilos próprios desta página
+   (o visual geral vem de base.css, carregado antes deste arquivo)
+   ============================================================= */
+
+/* ---------- CARDS DA STAFF ---------- */
+.top {
+  padding: 50px 0 10px;
+}
+.top h1 {
+  font-size: clamp(38px, 5.4vw, 64px);
+  font-weight: 800;
+  margin: 18px 0 12px;
+}
+.top p {
+  color: var(--mut);
+  font-size: 18px;
+  margin: 0;
+  max-width: 40em;
+}
+.roles {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 24px;
+}
+.role {
+  display: inline-flex;
+  gap: 8px;
+  align-items: center;
+  padding: 6px 14px;
+  border-radius: 99px;
+  font-size: 14px;
+  font-weight: 600;
+  border: 1px solid var(--edge);
+  background: var(--glass);
+}
+html[data-bj="light"] .role {
+  background: #fff;
+}
+.role i {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+.card {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 28px;
+  align-items: start;
+  padding: 30px;
+}
+.card .av {
+  width: 132px;
+  height: 132px;
+  border-radius: 50%;
+  box-shadow:
+    0 0 0 3px #f2c14e,
+    0 0 40px #f2c14e55;
+}
+.card h2 {
+  font-size: 38px;
+  font-weight: 800;
+}
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 10px 0 14px;
+}
+.tag {
+  padding: 5px 12px;
+  border-radius: 99px;
+  font-size: 13px;
+  font-weight: 700;
+  background: #f2c14e1f;
+  color: var(--gold);
+  border: 1px solid #f2c14e55;
+}
+.tag.adm {
+  background: #7c5cff1f;
+  color: #b9a6ff;
+  border-color: #7c5cff66;
+}
+html[data-bj="light"] .tag.adm {
+  color: #5a3fd6;
+}
+.card p {
+  color: var(--mut);
+  margin: 0 0 18px;
+}
+.ids {
+  display: grid;
+  gap: 10px;
+}
+.id {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 12px 12px 16px;
+  border-radius: 14px;
+  border: 1px solid var(--edge);
+  background: rgba(0, 0, 0, 0.2);
+}
+html[data-bj="light"] .id {
+  background: #fff;
+}
+.id small {
+  display: block;
+  color: var(--mut);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+}
+.id b {
+  font-size: 18px;
+  overflow-wrap: anywhere;
+}
+.links2 {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 16px;
+}
+@media (max-width: 640px) {
+  .card {
+    grid-template-columns: minmax(0, 1fr);
+    justify-items: start;
+  }
+  .card .av {
+    width: 104px;
+    height: 104px;
+  }
+}
+.grid2 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 16px;
+}
+@media (max-width: 820px) {
+  .grid2 {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+.grid2 h3 {
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+.grid2 p,
+.grid2 li {
+  color: var(--mut);
+}
+.grid2 ol {
+  margin: 0;
+  padding-left: 20px;
+  display: grid;
+  gap: 6px;
+}
+.ghosts {
+  display: flex;
+  margin-bottom: 12px;
+}
+.ghosts i {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  margin-left: -10px;
+  border: 2px solid var(--bg);
+  background: linear-gradient(135deg, #2a3560, #1a2142);
+}
+.ghosts i:first-child {
+  margin-left: 0;
+}
+html[data-bj="light"] .ghosts i {
+  background: linear-gradient(135deg, #dfe4f2, #c9d0e3);
+}

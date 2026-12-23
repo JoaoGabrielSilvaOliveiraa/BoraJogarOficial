@@ -1,0 +1,436 @@
+#root {
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+}
+main {
+  flex: 1;
+}
+#menu {
+  gap: clamp(1.2rem, 2.2vw, 2rem);
+}
+.short-brand {
+  display: none;
+}
+.brand {
+  font-size: 1.22rem;
+  gap: 0.6rem;
+}
+.navbar .btn {
+  flex-shrink: 0;
+}
+.welcome h1 {
+  line-height: 0.99;
+  letter-spacing: -0.062em;
+  font-size: clamp(4.1rem, 7.1vw, 6.35rem);
+}
+.welcome p {
+  max-width: 25em;
+}
+.intro {
+  padding-block: 2.6rem 3rem;
+  min-height: clamp(510px, 39.6vw, 590px);
+}
+.introduction {
+  position: relative;
+  padding: 2.8rem 0 1rem;
+}
+.portraits {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.45rem;
+  margin-top: 2.2rem;
+}
+.portraits.pair {
+  grid-template-columns: 1fr 1fr;
+  max-width: 49rem;
+  margin-inline: auto;
+}
+.person {
+  display: block;
+  position: relative;
+  overflow: hidden;
+  border-radius: 18px;
+  background: var(--panel);
+  border: 1px solid var(--edge);
+  isolation: isolate;
+  transition: border-color 0.3s;
+}
+.person:hover {
+  border-color: #f6c761bc;
+}
+.person:hover img {
+  transform: scale(1.045);
+}
+.person img {
+  width: 100%;
+  object-fit: cover;
+  aspect-ratio: 1.22;
+  transition: transform 0.45s;
+  object-position: 50% 42%;
+}
+.person-name {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  position: absolute;
+  inset: auto 0 0;
+  padding: 5rem 1.5rem 1.45rem;
+  gap: 0.75rem;
+  background: linear-gradient(transparent, #05091685 35%, #050916fa);
+}
+.person-name h3 {
+  color: #ffda8a;
+  font-size: clamp(1.4rem, 2.35vw, 2rem);
+}
+.person-name span {
+  font-size: 1rem;
+  color: #eeeef6;
+  text-align: right;
+}
+.page-start,
+.profile-page,
+.editor,
+.story {
+  padding-block: clamp(2.4rem, 5vw, 5rem);
+}
+.page-start {
+  padding-bottom: 2.5rem;
+}
+.page-start h1,
+.story h1,
+.editor h1,
+.profile-page h1 {
+  font-size: clamp(2.35rem, 4.9vw, 4rem);
+  line-height: 1.08;
+  margin-block: 1.15rem;
+}
+.page-start > p,
+.story-title p,
+.profile-story p,
+.chapters p,
+.editor > p {
+  font-size: 1.12rem;
+  max-width: 58ch;
+  line-height: 1.8;
+  white-space: pre-line;
+  overflow-wrap: anywhere;
+}
+.page-start > .btn {
+  margin: 1.5rem 0.75rem 0 0;
+}
+.story-title {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 3rem;
+  align-items: center;
+}
+.story-title > img {
+  width: min(100%, 260px);
+  justify-self: center;
+  filter: drop-shadow(0 6px 32px #ebac382b);
+}
+.chapters {
+  max-width: 50rem;
+  margin: 4rem auto 0;
+}
+.chapters section {
+  position: relative;
+  border-left: 1px solid #eec76b66;
+  padding: 0 0 2.7rem 2.5rem;
+}
+.chapters section:last-child {
+  padding-bottom: 0;
+}
+.chapters section:before {
+  content: "";
+  position: absolute;
+  left: -6px;
+  top: 0.72rem;
+  width: 11px;
+  height: 11px;
+  background: var(--gold);
+  transform: rotate(45deg);
+  box-shadow: 0 0 18px #fac45780;
+}
+.chapters h2 {
+  font-size: clamp(1.5rem, 2.2vw, 2.1rem);
+  color: #ffde91;
+}
+.chapters p,
+.profile-story p {
+  margin-top: 1.2rem;
+  max-width: none;
+}
+.chapters strong {
+  color: var(--text);
+}
+.discord-page .games-grid {
+  margin-top: 5rem;
+}
+.discord-page .copy {
+  background: #0f1d39;
+  color: var(--text);
+  border-radius: 4rem;
+  border: 1px solid var(--edge);
+}
+.profile-story {
+  display: grid;
+  grid-template-columns: 1fr 1.3fr;
+  gap: clamp(2.4rem, 5vw, 5rem);
+  align-items: center;
+  margin: 1.8rem auto 5rem;
+}
+.profile-story > img {
+  width: 100%;
+  object-fit: cover;
+  aspect-ratio: 1;
+  border: 1px solid var(--edge);
+  border-radius: 24px;
+}
+.profile-story h1 {
+  font-size: clamp(3.35rem, 6vw, 5.5rem);
+  margin: 0.6rem 0 0.3rem;
+}
+.profile-story h2 {
+  font-size: 1.6rem;
+}
+.profile-story .btn {
+  margin-top: 1.5rem;
+}
+.context-link,
+.footer a {
+  color: var(--gold);
+  font-weight: 560;
+}
+.context-link:hover,
+.footer a:hover {
+  text-decoration: underline;
+}
+.editor {
+  max-width: 800px;
+}
+.editor > .glass {
+  margin-top: 1.5rem;
+  overflow-wrap: anywhere;
+}
+.edit-photo {
+  display: grid;
+  grid-template-columns: minmax(100px, 155px) 1fr;
+  gap: 1.5rem;
+  align-items: center;
+}
+.edit-photo img,
+.avatar {
+  border-radius: 15px;
+  aspect-ratio: 1;
+  object-fit: cover;
+}
+.edit-photo h2,
+.editor .glass h2 {
+  font-size: 1.55rem;
+}
+.edit-photo input {
+  display: block;
+  width: 100%;
+  margin-top: 0.7rem;
+}
+.edit-photo input::file-selector-button {
+  color: var(--text);
+  background: #1b2a46;
+  border: 1px solid var(--edge);
+  padding: 0.5rem 0.8rem;
+  border-radius: 9px;
+  cursor: pointer;
+}
+.editor [role="status"] {
+  color: #ffdc8a;
+  margin-top: 0.75rem;
+}
+.model-row {
+  display: flex;
+  gap: 0.6rem;
+}
+.model-row .star {
+  font-size: 1.6rem;
+  color: var(--gold);
+  padding: 0.3rem 0.85rem;
+  line-height: 1;
+}
+.editor p + .chat,
+.glass label + button {
+  margin-top: 0.9rem;
+}
+.gallery-link {
+  margin-top: 1.6rem;
+}
+.glass > label:first-child,
+.glass > :first-child label:first-child {
+  margin-top: 0;
+}
+.glass > .part:first-child {
+  margin-top: 0;
+}
+#settings .glass > button {
+  margin-top: 1rem;
+}
+details .chips {
+  margin-top: 0.75rem;
+}
+.part-h b {
+  margin-right: auto;
+}
+.kao .copy {
+  color: #dae3f9;
+  background: #1b2a44;
+  box-shadow: none;
+}
+#fout {
+  font-size: 1.8rem;
+}
+.chat pre {
+  letter-spacing: 0;
+  line-height: 1.13;
+}
+@media (max-width: 1080px) {
+  #menu {
+    gap: 0;
+  }
+  .intro {
+    min-height: 470px;
+  }
+  .welcome h1 {
+    font-size: 7.45vw;
+  }
+  .person-name {
+    padding: 4rem 1rem 1.1rem;
+  }
+}
+@media (max-width: 820px) {
+  .person-name {
+    flex-direction: column;
+    gap: 0.2rem;
+  }
+  .portraits {
+    gap: 0.75rem;
+  }
+  .profile-story {
+    grid-template-columns: 0.78fr 1fr;
+    align-items: start;
+    gap: 1.5rem;
+  }
+}
+@media (max-width: 740px) {
+  .intro {
+    padding-block: 1.6rem 1rem;
+    gap: 1.35rem;
+  }
+  .welcome h1 {
+    font-size: clamp(3.25rem, 13vw, 4rem);
+    margin: 0.7rem 0 1rem;
+    line-height: 1;
+  }
+  .welcome p {
+    font-size: 1.03rem;
+  }
+  .dragon {
+    width: min(52vw, 225px);
+  }
+  .story-title,
+  .profile-story {
+    grid-template-columns: 1fr;
+    text-align: center;
+    justify-items: center;
+    gap: 1.8rem;
+  }
+  .story-title > img {
+    width: 155px;
+    grid-row: 1;
+  }
+  .story-title .actions {
+    justify-content: center;
+  }
+  .profile-story > img {
+    width: min(100%, 360px);
+  }
+  .profile-story .kicker {
+    justify-content: center;
+  }
+  .page-start {
+    text-align: center;
+  }
+  .page-start > p {
+    margin-inline: auto;
+  }
+  .page-start .game {
+    text-align: left;
+  }
+  .page-start > p,
+  .chapters p,
+  .profile-story p,
+  .story-title p {
+    font-size: 1rem;
+  }
+  .chapters section {
+    padding-left: 1.35rem;
+  }
+  .profile-story {
+    margin-bottom: 3rem;
+  }
+  .short-brand {
+    display: block;
+  }
+  .full-brand {
+    display: none;
+  }
+  .person img {
+    aspect-ratio: 0.85;
+  }
+  .person-name span {
+    font-size: 0.9rem;
+    text-align: left;
+  }
+  .person-name {
+    padding-inline: 0.7rem;
+  }
+  .join {
+    margin-block: 3rem;
+  }
+}
+@media (max-width: 580px) {
+  .portraits,
+  .portraits.pair {
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+    margin-top: 1.55rem;
+  }
+  .person img {
+    aspect-ratio: 1.48;
+  }
+  .person-name {
+    flex-direction: row;
+    align-items: baseline;
+    padding: 4rem 1.3rem 1.25rem;
+  }
+  .person-name h3 {
+    font-size: 1.65rem;
+  }
+  .person-name span {
+    font-size: 1rem;
+  }
+  .edit-photo {
+    grid-template-columns: 1fr;
+  }
+  .edit-photo img {
+    width: 9rem;
+  }
+  .editor label {
+    overflow-wrap: anywhere;
+  }
+  .actions {
+    align-items: stretch;
+  }
+  .profile-story p {
+    text-align: left;
+  }
+}

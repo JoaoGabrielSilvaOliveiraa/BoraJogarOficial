@@ -1,0 +1,907 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Ferramentas grátis para gamers · Bora Jogar</title>
+    <meta
+      name="claude:search"
+      content="Ferramentas grátis para gamers do Bora Jogar: montador de mira do Valorant com código para importar, conversor de sensibilidade entre Valorant, CS2, Apex e Overwatch 2 com eDPI e cm/360 e gerador de nick estilizado com letras especiais. Visual noturno azul-escuro com dourado e abas para cada ferramenta."
+    />
+    <meta
+      name="description"
+      content="Ferramentas grátis para gamers: monte sua mira do Valorant e copie o código, converta sua sensibilidade entre Valorant, CS2, Apex e Overwatch 2 e estilize seu nick."
+    />
+
+    <meta name="theme-color" content="#f2c14e" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Bora Jogar" />
+    <meta property="og:locale" content="pt_BR" />
+
+    <meta
+      property="og:title"
+      content="Ferramentas grátis para gamers · Bora Jogar"
+    />
+    <meta
+      property="og:description"
+      content="Mira do Valorant, conversor de sensibilidade e nick estilizado."
+    />
+
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <link rel="icon" href="/assets/img/logo.webp" />
+    <script>
+      try {
+        if (localStorage.getItem("bj-theme") === "light")
+          document.documentElement.setAttribute("data-bj", "light");
+      } catch (e) {}
+    </script>
+
+    <link rel="stylesheet" href="/assets/css/base.css" />
+    <link rel="stylesheet" href="/assets/css/ferramentas.css" />
+    <link rel="stylesheet" href="/assets/css/btg.css" />
+  </head>
+  <body>
+    <nav aria-label="Principal">
+      <div class="bar">
+        <a class="mark" href="/" aria-label="Bora Jogar, início"
+          ><img
+            src="/assets/img/logo.webp"
+            alt=""
+            width="34"
+            height="38"
+          /><span>Beyond the Game</span></a
+        >
+        <div class="links">
+          <a class="opt" href="/">Início</a
+          ><a class="opt2" href="/comunidade.html">Comunidade</a
+          ><a class="opt2" href="/ferramentas.html" aria-current="page"
+            >Ferramentas</a
+          ><a class="hl" href="/arcade.html">ASCII</a>
+        </div>
+        <button class="tt" id="tt" aria-label="Mudar para o tema claro">
+          <svg
+            class="sun"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+          >
+            <circle cx="12" cy="12" r="4.2" fill="currentColor" />
+            <path
+              d="M12 2v2.5M12 19.5V22M4.2 4.2l1.8 1.8M18 18l1.8 1.8M2 12h2.5M19.5 12H22M4.2 19.8 6 18M18 6l1.8-1.8"
+            /></svg
+          ><svg class="moon" viewBox="0 0 24 24" fill="currentColor">
+            <path
+              d="M20.5 14.6A8.5 8.5 0 0 1 9.4 3.5a8.5 8.5 0 1 0 11.1 11.1z"
+            />
+          </svg>
+        </button>
+        <a
+          class="btn mag"
+          href="https://discord.com/invite/uwJ9pJM4Wn"
+          target="_blank"
+          rel="noopener"
+          >Entrar no Discord</a
+        >
+      </div>
+    </nav>
+
+    <header class="top">
+      <div class="wrap">
+        <span class="eyebrow rv"><i></i>Ferramentas grátis</span>
+        <h1 class="rv">
+          Ferramentas pra <span class="gold">jogar melhor</span> (e zoar mais).
+        </h1>
+        <p class="rv">
+          Tudo grátis, sem login e direto no navegador. Procurando o gerador de
+          ASCII?
+          <a href="/arcade.html" style="color: var(--gold)"
+            >Ele tem página própria</a
+          >.
+        </p>
+        <div class="seg tabs rv" role="tablist" aria-label="Ferramentas">
+          <a href="#mira" data-t="mira">Mira Valorant</a
+          ><a href="#cs2" data-t="cs2">Mira CS2</a
+          ><a href="#sensi" data-t="sensi">Sensibilidade</a
+          ><a href="#fov" data-t="fov">FOV e zoom</a
+          ><a href="#reflexo" data-t="reflexo">Reflexo e mira</a
+          ><a href="#nick" data-t="nick">Nick</a
+          ><a href="/comunidade.html#clipes">Clipes ↗</a>
+        </div>
+      </div>
+    </header>
+
+    <main class="wrap">
+      <!-- ===== MIRA ===== -->
+      <section class="panel" id="p-mira" aria-labelledby="h-mira">
+        <div class="two">
+          <div class="glass">
+            <h2 id="h-mira">Montador de mira · Valorant</h2>
+            <p class="sub">Ajuste e copie o código pra importar no Valorant.</p>
+            <fieldset>
+              <legend>Cor</legend>
+              <div class="sw" id="cols"></div>
+            </fieldset>
+            <fieldset>
+              <legend>Contorno</legend>
+              <label class="chk"
+                ><input type="checkbox" id="m-h" /> Mostrar contorno</label
+              >
+              <label for="m-t">Espessura</label>
+              <div class="rng">
+                <input type="range" id="m-t" min="1" max="6" step="1" /><output
+                  id="o-m-t"
+                ></output>
+              </div>
+              <label for="m-o">Opacidade</label>
+              <div class="rng">
+                <input
+                  type="range"
+                  id="m-o"
+                  min="0"
+                  max="1"
+                  step="0.05"
+                /><output id="o-m-o"></output>
+              </div>
+            </fieldset>
+            <fieldset>
+              <legend>Ponto central</legend>
+              <label class="chk"
+                ><input type="checkbox" id="m-d" /> Mostrar ponto</label
+              >
+              <label for="m-z">Tamanho</label>
+              <div class="rng">
+                <input type="range" id="m-z" min="1" max="6" step="1" /><output
+                  id="o-m-z"
+                ></output>
+              </div>
+            </fieldset>
+            <fieldset>
+              <legend>Linhas internas</legend>
+              <label class="chk"
+                ><input type="checkbox" id="m-ib" /> Mostrar</label
+              >
+              <label for="m-il">Comprimento</label>
+              <div class="rng">
+                <input
+                  type="range"
+                  id="m-il"
+                  min="0"
+                  max="20"
+                  step="1"
+                /><output id="o-m-il"></output>
+              </div>
+              <label for="m-it">Espessura</label>
+              <div class="rng">
+                <input
+                  type="range"
+                  id="m-it"
+                  min="0"
+                  max="10"
+                  step="1"
+                /><output id="o-m-it"></output>
+              </div>
+              <label for="m-io">Distância do centro</label>
+              <div class="rng">
+                <input
+                  type="range"
+                  id="m-io"
+                  min="0"
+                  max="20"
+                  step="1"
+                /><output id="o-m-io"></output>
+              </div>
+            </fieldset>
+            <fieldset>
+              <legend>Linhas externas</legend>
+              <label class="chk"
+                ><input type="checkbox" id="m-ob" /> Mostrar</label
+              >
+              <label for="m-ol">Comprimento</label>
+              <div class="rng">
+                <input
+                  type="range"
+                  id="m-ol"
+                  min="0"
+                  max="10"
+                  step="1"
+                /><output id="o-m-ol"></output>
+              </div>
+              <label for="m-ot">Espessura</label>
+              <div class="rng">
+                <input
+                  type="range"
+                  id="m-ot"
+                  min="0"
+                  max="10"
+                  step="1"
+                /><output id="o-m-ot"></output>
+              </div>
+              <label for="m-oo">Distância do centro</label>
+              <div class="rng">
+                <input
+                  type="range"
+                  id="m-oo"
+                  min="0"
+                  max="40"
+                  step="1"
+                /><output id="o-m-oo"></output>
+              </div>
+            </fieldset>
+          </div>
+          <div>
+            <div class="glass">
+              <div class="prev" id="prev">
+                <canvas id="cv" width="320" height="200"></canvas>
+              </div>
+              <div class="bgs chips" id="bgs">
+                <button data-b="" aria-pressed="true">Parede</button
+                ><button data-b="b2" aria-pressed="false">Céu</button
+                ><button data-b="b3" aria-pressed="false">Escuro</button>
+              </div>
+              <label for="code">Código da mira</label>
+              <div class="out">
+                <div class="code" id="code"></div>
+                <button class="copy" id="cpy">Copiar</button>
+              </div>
+              <p class="hint">
+                No Valorant: Configurações → Mira → ícone de importar perfil
+                (seta pra baixo) → cole o código. A prévia é uma aproximação: no
+                jogo pode mudar um pouquinho.
+              </p>
+              <label for="imp">Tem um código? Cole aqui pra ver e editar</label>
+              <div class="out">
+                <input
+                  type="text"
+                  id="imp"
+                  placeholder="0;P;c;5;h;0;0l;4;0o;2;0a;1;0f;0;1b;0"
+                /><button class="copy" id="impb">Carregar</button>
+              </div>
+              <h3 style="font-size: 18px; margin-top: 24px">Miras prontas</h3>
+              <div class="chips" id="pcats" style="margin-top: 10px"></div>
+              <div class="presets" id="presets"></div>
+              <p class="hint" id="pnote"></p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== MIRA DO CS2 (assets/js/ferramentas/mira-cs2.js) ===== -->
+      <section class="panel hide" id="p-cs2" aria-labelledby="h-cs2">
+        <div class="two">
+          <form class="glass" id="c2-form" onsubmit="return false;">
+            <h2 id="h-cs2">Montador de mira · CS2</h2>
+            <p class="sub">
+              Monte e copie os comandos pro console do CS2 (sistema novo, em
+              pixels).
+            </p>
+            <label for="c2-style">Estilo</label>
+            <select id="c2-style"></select>
+            <fieldset>
+              <legend>Tamanho (em pixels)</legend>
+              <label for="c2-length">Comprimento</label>
+              <div class="rng">
+                <input
+                  type="range"
+                  id="c2-length"
+                  min="0"
+                  max="40"
+                  step="1"
+                /><output id="c2-o-length"></output>
+              </div>
+              <label for="c2-thickness">Espessura</label>
+              <div class="rng">
+                <input
+                  type="range"
+                  id="c2-thickness"
+                  min="0"
+                  max="32"
+                  step="1"
+                /><output id="c2-o-thickness"></output>
+              </div>
+              <label for="c2-gap">Distância do centro</label>
+              <div class="rng">
+                <input
+                  type="range"
+                  id="c2-gap"
+                  min="-5"
+                  max="20"
+                  step="1"
+                /><output id="c2-o-gap"></output>
+              </div>
+              <p class="hint hide" id="c2-negativo">
+                Distância negativa só funciona no estilo 2 (cruz dinâmica
+                clássica).
+              </p>
+              <label class="chk"
+                ><input type="checkbox" id="c2-dot" /> Ponto central</label
+              >
+              <label class="chk"
+                ><input type="checkbox" id="c2-t" /> Estilo T (sem a linha de
+                cima)</label
+              >
+              <label class="chk"
+                ><input type="checkbox" id="c2-recoil" /> Seguir o recuo (a mira
+                acompanha o spray)</label
+              >
+            </fieldset>
+            <fieldset>
+              <legend>Cores</legend>
+              <div class="row">
+                <div>
+                  <label for="c2-cor">Cor da mira</label
+                  ><input type="color" id="c2-cor" />
+                </div>
+                <div>
+                  <label for="c2-a">Opacidade</label>
+                  <div class="rng">
+                    <input
+                      type="range"
+                      id="c2-a"
+                      min="0"
+                      max="255"
+                      step="1"
+                    /><output id="c2-o-a"></output>
+                  </div>
+                </div>
+              </div>
+              <label for="c2-outline">Contorno</label>
+              <select id="c2-outline">
+                <option value="0">Sem contorno</option>
+                <option value="1">Contorno completo</option>
+                <option value="2">Meio contorno</option>
+              </select>
+              <div class="row">
+                <div>
+                  <label for="c2-ocor">Cor do contorno</label
+                  ><input type="color" id="c2-ocor" />
+                </div>
+                <div>
+                  <label for="c2-oa">Opacidade</label>
+                  <div class="rng">
+                    <input
+                      type="range"
+                      id="c2-oa"
+                      min="0"
+                      max="255"
+                      step="1"
+                    /><output id="c2-o-oa"></output>
+                  </div>
+                </div>
+              </div>
+            </fieldset>
+            <fieldset>
+              <legend>Resolução</legend>
+              <label for="c2-altura"
+                >Altura da sua tela (a mira se ajusta sozinha em outras
+                resoluções)</label
+              >
+              <select id="c2-altura">
+                <option value="720">720 (1280×720)</option>
+                <option value="768">768 (1366×768)</option>
+                <option value="900">900 (1600×900)</option>
+                <option value="960">960 (1280×960, 4:3 esticado)</option>
+                <option value="1024">1024 (1280×1024)</option>
+                <option value="1050">1050 (1680×1050)</option>
+                <option value="1080">1080 (1920×1080)</option>
+                <option value="1200">1200 (1920×1200)</option>
+                <option value="1440">1440 (2560×1440)</option>
+                <option value="2160">2160 (3840×2160, 4K)</option>
+              </select>
+            </fieldset>
+            <details>
+              <summary>Avançado: estilos dinâmicos e mira com zoom</summary>
+              <label for="c2-spread"
+                >Limite de abertura (dynamic spread limit)</label
+              >
+              <div class="rng">
+                <input
+                  type="range"
+                  id="c2-spread"
+                  min="0"
+                  max="255"
+                  step="1"
+                /><output id="c2-o-spread"></output>
+              </div>
+              <label for="c2-splitdist"
+                >Distância da divisão (split dist)</label
+              >
+              <div class="rng">
+                <input
+                  type="range"
+                  id="c2-splitdist"
+                  min="0"
+                  max="16"
+                  step="1"
+                /><output id="c2-o-splitdist"></output>
+              </div>
+              <label for="c2-inner">Opacidade interna (inner mod)</label>
+              <div class="rng">
+                <input
+                  type="range"
+                  id="c2-inner"
+                  min="0"
+                  max="1"
+                  step="0.01"
+                /><output id="c2-o-inner"></output>
+              </div>
+              <label for="c2-outer">Opacidade externa (outer mod)</label>
+              <div class="rng">
+                <input
+                  type="range"
+                  id="c2-outer"
+                  min="0.3"
+                  max="1"
+                  step="0.01"
+                /><output id="c2-o-outer"></output>
+              </div>
+              <label for="c2-ratio">Proporção da divisão (split ratio)</label>
+              <div class="rng">
+                <input
+                  type="range"
+                  id="c2-ratio"
+                  min="0"
+                  max="1"
+                  step="0.01"
+                /><output id="c2-o-ratio"></output>
+              </div>
+              <label for="c2-scopeDot">Tamanho do ponto da mira com zoom</label>
+              <div class="rng">
+                <input
+                  type="range"
+                  id="c2-scopeDot"
+                  min="0.1"
+                  max="2"
+                  step="0.1"
+                /><output id="c2-o-scopeDot"></output>
+              </div>
+              <label class="chk"
+                ><input type="checkbox" id="c2-scopeCor" /> Ponto do zoom com a
+                cor da mira</label
+              >
+            </details>
+            <button
+              class="btn ghost"
+              type="button"
+              id="c2-padrao"
+              style="margin-top: 14px"
+            >
+              Voltar ao padrão do jogo
+            </button>
+          </form>
+          <div>
+            <div class="glass">
+              <div class="prev" id="c2-prev">
+                <canvas id="c2-cv" width="320" height="200"></canvas>
+              </div>
+              <p class="hint">
+                Prévia em pixels de uma tela 1080p, ampliada 4×. Pode variar 1
+                pixel do jogo.
+              </p>
+              <p class="hint hide" id="c2-aviso">
+                A prévia deste estilo é aproximada. Os comandos estão certos:
+                confira o desenho no jogo.
+              </p>
+              <label>Código pro jogo (Mira → Compartilhar ou importar)</label>
+              <div class="out">
+                <div class="code" id="c2-codigo"></div>
+                <button class="copy" type="button" id="c2-copiar-codigo">
+                  Copiar código
+                </button>
+              </div>
+              <p class="hint">
+                Igual ao código do Valorant: no CS2, abra Configurações → Mira →
+                Compartilhar ou importar, cole e clique em Importar. Distância
+                negativa e os ajustes avançados de zoom ainda só vão pelo
+                console.
+              </p>
+              <label>Comandos pro console</label>
+              <div class="code" id="c2-cmd"></div>
+              <div class="out" style="margin-top: 10px">
+                <button class="copy" type="button" id="c2-copiar">
+                  Copiar pro console</button
+                ><button class="copy" type="button" id="c2-copiar-cfg">
+                  Copiar pro autoexec.cfg
+                </button>
+              </div>
+              <p class="hint">
+                No CS2: aperte <b>'</b> (aspas simples) pra abrir o console,
+                cole e aperte Enter. O console precisa estar ligado em
+                Configurações → Jogo → Ativar console do desenvolvedor.
+              </p>
+              <label for="c2-imp"
+                >Tem um código CS... ou comandos de mira? Cole aqui pra ver e
+                editar</label
+              >
+              <div class="out">
+                <input
+                  type="text"
+                  id="c2-imp"
+                  placeholder="Código CS... ou comandos cl_crosshair..."
+                /><button class="copy" type="button" id="c2-carregar">
+                  Carregar
+                </button>
+              </div>
+              <h3 style="font-size: 18px; margin-top: 24px">Miras prontas</h3>
+              <div class="chips" id="c2-cats" style="margin-top: 10px"></div>
+              <div class="presets" id="c2-prontas"></div>
+              <p class="hint">
+                Pros: brasileiros primeiro, valores do prosettings.net (dezembro
+                de 2026, sistema novo em pixels). Zoeiras: ótimas pra
+                personalizada, péssimas pra competitiva. A do Rion veio direto
+                do código exportado do jogo.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== SENSIBILIDADE ===== -->
+      <section class="panel hide" id="p-sensi" aria-labelledby="h-sensi">
+        <div class="two">
+          <div class="glass">
+            <h2 id="h-sensi">Conversor de sensibilidade</h2>
+            <p class="sub">Mesmo movimento de mouse, mesmo giro de câmera.</p>
+            <label for="s-from">Jogo de origem</label
+            ><select id="s-from"></select>
+            <div class="row">
+              <div>
+                <label for="s-sens">Sensibilidade</label
+                ><input
+                  type="number"
+                  id="s-sens"
+                  value="0.35"
+                  step="0.001"
+                  min="0"
+                  inputmode="decimal"
+                />
+              </div>
+              <div>
+                <label for="s-dpi">DPI do mouse</label
+                ><input
+                  type="number"
+                  id="s-dpi"
+                  value="800"
+                  step="50"
+                  min="1"
+                  inputmode="numeric"
+                />
+              </div>
+            </div>
+            <label for="s-to">Jogo de destino</label
+            ><select id="s-to"></select>
+            <label for="s-dpi2">DPI no destino</label
+            ><input
+              type="number"
+              id="s-dpi2"
+              value="800"
+              step="50"
+              min="1"
+              inputmode="numeric"
+            />
+            <p class="hint">
+              Mudou o DPI do mouse? Coloque o novo valor aqui que a conta já
+              compensa.
+            </p>
+          </div>
+          <div class="glass">
+            <span class="sub" id="s-lab">Sensibilidade no destino</span>
+            <div class="big gold" id="s-out">0</div>
+            <div class="out">
+              <button class="copy" id="s-cpy">Copiar valor</button>
+            </div>
+            <div class="stats">
+              <div class="stat">
+                <b id="s-cm">0</b><span>cm por volta de 360°</span>
+              </div>
+              <div class="stat">
+                <b id="s-e1">0</b><span id="s-e1l">eDPI na origem</span>
+              </div>
+              <div class="stat">
+                <b id="s-e2">0</b><span id="s-e2l">eDPI no destino</span>
+              </div>
+            </div>
+            <div class="note">
+              A conversão é exata pra mira normal (sem zoom), porque usa o valor
+              de giro de cada jogo. Mira com zoom (scope, ADS) funciona
+              diferente em cada jogo e pode precisar de ajuste fino. O eDPI só
+              dá pra comparar entre pessoas do mesmo jogo. São
+              <b id="s-n">30</b> jogos na lista.
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== FOV E ZOOM ===== -->
+      <section class="panel hide" id="p-fov" aria-labelledby="h-fov">
+        <div class="two">
+          <div class="glass">
+            <h2 id="h-fov">Calculadora de FOV</h2>
+            <p class="sub">Quanto do mapa cada jogo mostra na sua tela.</p>
+            <label for="f-tela">Proporção da tela no jogo</label
+            ><select id="f-tela"></select>
+            <label for="f-jogo">Jogo</label
+            ><select id="f-jogo"></select>
+            <label for="f-valor">FOV no jogo</label
+            ><input
+              type="number"
+              id="f-valor"
+              value="90"
+              step="0.01"
+              min="1"
+              max="179"
+              inputmode="decimal"
+            />
+            <p class="hint" id="f-fixo" hidden>
+              Esse jogo não deixa mudar o FOV.
+            </p>
+            <p class="hint aviso" id="f-aviso-valor" hidden></p>
+            <div id="f-outro" hidden>
+              <label for="f-tipo">Como esse jogo mede o FOV</label
+              ><select id="f-tipo">
+                <option value="1.7777777777777777">
+                  Horizontal, medido em 16:9
+                </option>
+                <option value="1.3333333333333333">
+                  Horizontal, medido em 4:3
+                </option>
+                <option value="v">Vertical</option>
+              </select>
+              <p class="hint">
+                Não sabe? Procure "FOV type" ou "hfov/vfov" do jogo. Na dúvida,
+                a maioria usa horizontal em 16:9.
+              </p>
+            </div>
+            <div class="stats">
+              <div class="stat">
+                <b id="f-h">–</b><span>horizontal na sua tela</span>
+              </div>
+              <div class="stat">
+                <b id="f-v">–</b><span>vertical na sua tela</span>
+              </div>
+            </div>
+          </div>
+          <div class="glass">
+            <span class="sub"
+              >Pra ver a mesma coisa em outro jogo, coloque:</span
+            >
+            <ul class="fov-lista" id="f-lista"></ul>
+            <div class="note">
+              Conta exata pela geometria da tela, com a mesma proporção que você
+              escolheu. No 4:3 esticado vale o 4:3, porque o jogo desenha em 4:3
+              e só estica a imagem. O Apex ficou de fora porque o número do jogo
+              não é um ângulo exato.
+            </div>
+          </div>
+        </div>
+        <div class="glass fov-zoom">
+          <h2>Sensibilidade no zoom</h2>
+          <p class="sub">
+            Quanto multiplicar a sensibilidade quando mira com zoom (scope,
+            ADS).
+          </p>
+          <div class="row">
+            <div>
+              <label for="f-zh">FOV horizontal sem zoom</label
+              ><input
+                type="number"
+                id="f-zh"
+                value="106.26"
+                step="0.01"
+                inputmode="decimal"
+              />
+            </div>
+            <div>
+              <label for="f-zmodo">Zoom informado por</label
+              ><select id="f-zmodo">
+                <option value="x">Ampliação (ex.: 2×)</option>
+                <option value="f">FOV horizontal no zoom</option>
+              </select>
+            </div>
+            <div id="f-zx-box">
+              <label for="f-zx">Ampliação</label
+              ><input
+                type="number"
+                id="f-zx"
+                value="2"
+                step="0.01"
+                min="0.01"
+                inputmode="decimal"
+              />
+            </div>
+            <div id="f-zf-box" hidden>
+              <label for="f-zf">FOV no zoom</label
+              ><input
+                type="number"
+                id="f-zf"
+                value="40"
+                step="0.01"
+                inputmode="decimal"
+              />
+            </div>
+          </div>
+          <div class="row">
+            <div>
+              <label for="f-zmet">Igualar o movimento</label
+              ><select id="f-zmet">
+                <option value="0">Perto da mira (0%) · recomendado</option>
+                <option value="0.5625">
+                  A 56,25% da tela (altura do 16:9)
+                </option>
+                <option value="0.75">A 75% da tela</option>
+                <option value="1">Na borda da tela (100%)</option>
+                <option value="360">Mesmo giro de 360°</option>
+              </select>
+            </div>
+            <div>
+              <label for="f-zs">Sua sensibilidade sem zoom</label
+              ><input
+                type="number"
+                id="f-zs"
+                value="1"
+                step="0.001"
+                min="0"
+                inputmode="decimal"
+              />
+            </div>
+          </div>
+          <div class="stats">
+            <div class="stat">
+              <b id="f-zmult">–</b><span>multiplicador</span>
+            </div>
+            <div class="stat">
+              <b id="f-zsens" class="gold">–</b
+              ><span>sensibilidade no zoom</span>
+            </div>
+            <div class="stat">
+              <b id="f-zfov">–</b><span id="f-zaumento">FOV no zoom</span>
+            </div>
+          </div>
+          <div class="out">
+            <button class="copy" type="button" id="f-cpy">
+              Copiar sensibilidade do zoom
+            </button>
+          </div>
+          <div class="note">
+            "Perto da mira" faz o mouse mover o alvo no mesmo ritmo dentro e
+            fora do zoom: é o que a maioria dos pros prefere. Atenção: muitos
+            jogos já têm uma opção própria de multiplicador de zoom que funciona
+            do jeito deles. Use este número quando o jogo pede a sensibilidade
+            do zoom direto, ou compare com o padrão do jogo.
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== TESTE DE REFLEXO E MIRA ===== -->
+      <section class="panel hide" id="p-reflexo" aria-labelledby="h-reflexo">
+        <div class="two teste">
+          <div class="glass">
+            <h2 id="h-reflexo">Reflexo e mira</h2>
+            <p class="sub">
+              Teste seu tempo de reação e sua mira. Com login, entra no ranking
+              do Reino.
+            </p>
+            <div
+              class="chips"
+              id="t-modos"
+              role="group"
+              aria-label="Escolha o teste"
+            >
+              <button type="button" data-modo="reflexo" aria-pressed="true">
+                ⚡ Reflexo</button
+              ><button type="button" data-modo="mira" aria-pressed="false">
+                🎯 Mira
+              </button>
+            </div>
+            <div class="t-area" id="t-area"></div>
+            <a class="btn ghost t-login" id="t-login" hidden
+              >Entrar no site pra salvar no ranking</a
+            >
+            <p class="hint">
+              Tudo é medido no seu navegador, então a internet não atrapalha. O
+              mouse e o monitor contam: telas de 144 Hz ou mais ganham alguns
+              milissegundos.
+            </p>
+          </div>
+          <div class="glass">
+            <h3 id="t-rk-titulo">Ranking de reflexo</h3>
+            <p class="hint" id="t-rk-dica">Menor média ganha.</p>
+            <ol class="ranking" id="t-rk"></ol>
+            <p class="sub" id="t-meu"></p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== NICK ===== -->
+      <section class="panel hide" id="p-nick" aria-labelledby="h-nick">
+        <div class="glass" style="max-width: 860px">
+          <h2 id="h-nick">Nick estilizado</h2>
+          <p class="sub">Digite e copie o estilo que curtir.</p>
+          <div class="row">
+            <div>
+              <label for="n-in">Seu nick</label
+              ><input type="text" id="n-in" value="Bora Jogar" maxlength="30" />
+            </div>
+            <div>
+              <label for="n-dec">Enfeite</label
+              ><select id="n-dec"></select>
+            </div>
+          </div>
+          <ul class="nicks" id="n-out"></ul>
+          <div class="note">
+            Funciona no Discord e na maioria das redes. No Valorant e no LoL,
+            vários desses caracteres não são aceitos no nick do jogo. Sem
+            acentos: letras com acento ficam no estilo normal.
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <section class="join">
+      <div class="wrap">
+        <div class="glass rv">
+          <img
+            src="/assets/img/logo-lg.webp"
+            alt="Logo do Bora Jogar: dragão dourado sob um céu estrelado"
+            width="120"
+            height="132"
+            loading="lazy"
+          />
+          <div>
+            <h2>Feito pela galera do <span class="gold">Bora Jogar</span>.</h2>
+            <p>Tem ideia de ferramenta nova? Chama no Discord.</p>
+          </div>
+          <a
+            class="btn mag"
+            href="https://discord.com/invite/uwJ9pJM4Wn"
+            target="_blank"
+            rel="noopener"
+            >Entrar no Discord</a
+          >
+        </div>
+      </div>
+    </section>
+    <footer>
+      <div class="wrap btg-links">
+        <a href="/reino.html">O Reino</a><a href="/equipe.html">Equipe</a
+        ><a href="/geradores.html">Geradores</a
+        ><a href="/conquistas.html">Conquistas</a
+        ><a href="/privacidade.html">Privacidade</a>
+      </div>
+      <div class="wrap">
+        <span
+          >Ferramentas de <b style="color: var(--gold)">Rion</b> ·
+          <a href="/fundadores.html">Fundadores</a> · Bora Jogar ·
+          <a href="/">Início</a> · <a href="/arcade.html">Gerador ASCII</a> ·
+          <a href="/equipe.html">Staff</a> ·
+          <a href="/comunidade.html">Comunidade</a> ·
+          <a href="/termos.html">Termos e privacidade</a></span
+        ><span
+          >Projeto de fã, sem ligação com a Riot Games ou com os outros jogos
+          citados.</span
+        >
+      </div>
+    </footer>
+
+    <!-- núcleo: o mesmo em todas as páginas, nesta ordem -->
+    <script src="/assets/js/nucleo/base.js"></script>
+    <script src="/assets/js/nucleo/conta.js"></script>
+    <script src="/assets/js/nucleo/sons.js"></script>
+    <script src="/assets/js/nucleo/efeitos.js"></script>
+    <script src="/assets/js/nucleo/ceu.js"></script>
+    <script src="/assets/js/nucleo/menu-celular.js"></script>
+    <script src="/assets/js/nucleo/segredos.js"></script>
+    <script src="/assets/js/compartilhado/mira-nucleo.js"></script>
+    <script src="/assets/js/ferramentas/api.js"></script>
+    <script src="/assets/js/ferramentas/mira.js"></script>
+    <script src="/assets/js/ferramentas/mira-cs2.js"></script>
+    <script src="/assets/js/ferramentas/sensibilidade.js"></script>
+    <script src="/assets/js/ferramentas/fov.js"></script>
+    <script src="/assets/js/ferramentas/testes-regras.js"></script>
+    <script src="/assets/js/ferramentas/testes.js"></script>
+    <script src="/assets/js/ferramentas/nick.js"></script>
+    <script src="/assets/js/ferramentas/abas.js"></script>
+  </body>
+</html>

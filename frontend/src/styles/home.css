@@ -1,0 +1,429 @@
+.hero {
+  position: relative;
+  isolation: isolate;
+}
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 -3rem;
+  z-index: -1;
+  background:
+    linear-gradient(to top, var(--night) 0%, transparent 20%),
+    url(/assets/brand/realm.webp) center bottom / 100% 100% no-repeat;
+}
+.intro {
+  min-height: clamp(435px, 38.5vw, 550px);
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  align-items: center;
+  gap: 1.8rem;
+  padding-block: 1.6rem 2.1rem;
+}
+.welcome {
+  position: relative;
+  z-index: 1;
+  padding-bottom: 0.2rem;
+}
+.welcome h1 {
+  font-size: clamp(4rem, 7.5vw, 6.5rem);
+  line-height: 1.1;
+  letter-spacing: -0.067em;
+  margin: 1.15rem 0;
+  font-weight: 790;
+  text-shadow: 0 4px 26px #a1cbff0d;
+}
+.welcome h1 .gold {
+  filter: drop-shadow(0 2px 24px #edb14522);
+  padding-right: 0.08em;
+}
+.welcome p {
+  font-size: clamp(1.08rem, 1.52vw, 1.28rem);
+  color: #c2cce3;
+  line-height: 1.62;
+  max-width: 26em;
+  letter-spacing: -0.012em;
+  text-wrap: pretty;
+}
+.actions {
+  display: flex;
+  gap: 1rem;
+  margin-top: 2rem;
+  flex-wrap: wrap;
+}
+.dragon {
+  width: 89%;
+  justify-self: center;
+  position: relative;
+  display: grid;
+  place-items: center;
+  aspect-ratio: 1;
+  isolation: isolate;
+  border-radius: 50%;
+}
+.dragon::before {
+  content: "";
+  position: absolute;
+  inset: -16%;
+  background: radial-gradient(closest-side, #f8bf5140, transparent 91%);
+  z-index: -1;
+}
+.dragon img {
+  width: 108%;
+  max-width: unset;
+  position: absolute;
+  filter: drop-shadow(0 12px 15px #03040cc7) drop-shadow(0 0 16px #ffd46726);
+  animation: float 7s ease-in-out infinite;
+}
+.orbit {
+  position: absolute;
+  inset: -2%;
+  border: 1px solid #f9c96257;
+  border-radius: 50%;
+  animation: spin 80s linear infinite;
+}
+.orbit:before,
+.orbit:after {
+  content: "";
+  position: absolute;
+  display: block;
+  top: 18%;
+  right: 10%;
+  height: 8px;
+  width: 8px;
+  background: #ffe6a6;
+  box-shadow:
+    0 0 5px 2px #ffc23e,
+    0 0 16px 4px #ff9718a1;
+  border-radius: 100%;
+}
+.orbit:after {
+  top: 81%;
+  left: 10%;
+}
+.inner {
+  inset: -6%;
+  border: 1px dashed #b4c9f53b;
+  animation-direction: reverse;
+  animation-duration: 120s;
+}
+.inner:before,
+.inner:after {
+  width: 5px;
+  height: 5px;
+  top: 49%;
+  right: -3px;
+  background: #e2f5ff;
+  box-shadow: 0 0 10px 2px #6cb1f8;
+}
+.inner:after {
+  top: 50%;
+  left: -3px;
+}
+#embers {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  overflow: hidden;
+  pointer-events: none;
+  border-radius: 50%;
+}
+#embers i {
+  width: 3px;
+  height: 3px;
+  position: absolute;
+  bottom: 5%;
+  background: #ffe999;
+  border-radius: 50%;
+  box-shadow: 0 0 8px #ffc24a;
+  animation: rise linear infinite;
+}
+.games {
+  position: relative;
+  padding-top: 2.7rem;
+}
+.games-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.55rem;
+  margin-top: 2rem;
+}
+.game {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  overflow: hidden;
+  border-radius: 20px;
+  padding: 2.05rem 2.25rem;
+  border: 1px solid var(--tint);
+  transition:
+    border-color 0.25s,
+    box-shadow 0.25s;
+}
+.game:hover {
+  border-color: var(--accent);
+  box-shadow: 0 0 22px var(--tint);
+}
+.game img {
+  position: absolute;
+  max-width: none;
+  z-index: -2;
+  transition: scale 0.5s;
+  transform-origin: 72% 20%;
+}
+.game:hover img {
+  scale: 1.045;
+}
+.game::before,
+.game::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+}
+.valorant {
+  --accent: #ff5667;
+  --tint: #fc495a66;
+  background: linear-gradient(115deg, #260f20, #6f233c 67%, #fc475d);
+}
+.valorant::before {
+  background:
+    linear-gradient(95deg, #140f20 3%, #260f20a8 39%, transparent 72%),
+    linear-gradient(0deg, #170c1fd9, transparent 58%);
+}
+.valorant::after {
+  z-index: -3;
+  background:
+    linear-gradient(
+      120deg,
+      transparent 42%,
+      #ff52624a 42% 60%,
+      transparent 60%
+    ),
+    linear-gradient(-60deg, transparent 18%, #ff5768b8 18% 27%, transparent 27%);
+}
+.valorant img {
+  width: 83%;
+  top: -10%;
+  right: -5%;
+}
+.league {
+  --accent: #f5cf7c;
+  --tint: #648ee770;
+  background: #142a48;
+}
+.league img {
+  width: 144%;
+  top: -15%;
+  right: -31%;
+}
+.league::before {
+  background:
+    linear-gradient(
+      90deg,
+      #081326 4%,
+      #081735ea 31%,
+      #0a193a99 50%,
+      transparent 76%
+    ),
+    linear-gradient(0deg, #061027db, transparent 60%);
+}
+.game-logo {
+  color: var(--accent);
+  width: 2.68rem;
+  height: 2.68rem;
+  margin-bottom: 1rem;
+}
+.game h3 {
+  font-size: clamp(1.5rem, 2.15vw, 2rem);
+  text-shadow: 0 1px 8px #0008;
+}
+.game p {
+  margin: 0.5rem 0 1.6rem;
+  color: #d2d9ed;
+  text-shadow: 0 1px 6px #000;
+}
+.game-action {
+  font-size: 0.92rem;
+  display: inline-flex;
+  gap: 0.55rem;
+  align-items: center;
+  border-radius: 3rem;
+  background: #0a0c1c7d;
+  border: 1px solid #fff4;
+  padding: 0.55rem 1.15rem;
+  font-weight: 640;
+}
+.join {
+  position: relative;
+  border-radius: 24px;
+  overflow: hidden;
+  margin-block: 6.8rem 4rem;
+  padding: 3.2rem 1.5rem;
+  text-align: center;
+  background:
+    linear-gradient(#05091680, #05091630),
+    url(/assets/brand/realm.webp) center bottom/cover;
+  border: 1px solid var(--edge);
+}
+.join > .icon {
+  color: var(--gold);
+  width: 2.9rem;
+  height: 2.9rem;
+  margin-bottom: 0.95rem;
+}
+.join p {
+  margin: 0.65rem 0 1.35rem;
+  color: #d6def3;
+}
+@media (max-width: 1080px) {
+  .intro {
+    grid-template-columns: 1.3fr 1fr;
+  }
+  .game {
+    padding: 1.5rem;
+  }
+  .game p {
+    max-width: 12rem;
+  }
+  .actions .btn {
+    padding-inline: 1.1rem;
+  }
+  .actions {
+    gap: 0.75rem;
+  }
+  .league img {
+    width: 170%;
+    right: -41%;
+    top: -5%;
+  }
+  .valorant img {
+    width: 100%;
+    right: -13%;
+    top: -4%;
+  }
+}
+@media (max-width: 865px) {
+  .intro {
+    gap: 0.75rem;
+  }
+  .actions .btn {
+    font-size: 0.92rem;
+    padding-inline: 1rem;
+  }
+  .welcome h1 {
+    font-size: 7.7vw;
+  }
+  .games-grid {
+    gap: 1rem;
+  }
+  .game h3 {
+    max-width: 10rem;
+  }
+  .game-logo {
+    width: 2rem;
+    height: 2rem;
+  }
+  .game p {
+    font-size: 1rem;
+    max-width: 10rem;
+  }
+  .game-action {
+    margin-top: auto;
+  }
+  .game {
+    padding: 1.3rem;
+  }
+}
+@media (max-width: 740px) {
+  .hero::before {
+    background-size:
+      100% 100%,
+      auto 85%;
+    background-position:
+      bottom,
+      57% bottom;
+  }
+  .intro {
+    display: flex;
+    flex-direction: column-reverse;
+    gap: 1.65rem;
+    padding-block: 1.7rem;
+    text-align: center;
+  }
+  .welcome p {
+    margin: auto;
+    font-size: 1.04rem;
+  }
+  .welcome h1 {
+    font-size: clamp(2.9rem, 13vw, 4rem);
+    margin: 0.65rem 0 0.8rem;
+  }
+  .kicker,
+  .actions {
+    justify-content: center;
+  }
+  .actions {
+    margin-top: 1.4rem;
+  }
+  .actions .btn {
+    min-height: 46px;
+  }
+  .dragon {
+    width: min(56vw, 245px);
+  }
+  .games {
+    padding-top: 2.8rem;
+  }
+  .games-grid {
+    grid-template-columns: 1fr;
+    margin: 1.5rem auto 0;
+    max-width: 540px;
+  }
+  .game {
+    padding: 1.6rem;
+  }
+  .game h3 {
+    max-width: none;
+    font-size: clamp(1.3rem, 4.75vw, 1.6rem);
+  }
+  .game p {
+    max-width: 12rem;
+    margin-bottom: 1.2rem;
+  }
+  .game-logo {
+    margin-bottom: 0.7rem;
+  }
+  .join {
+    margin-block: 4rem 2.7rem;
+  }
+}
+@media (max-width: 410px) {
+  .actions {
+    gap: 0.5rem;
+  }
+  .actions .btn {
+    font-size: 0.875rem;
+    padding-inline: 0.8rem;
+    gap: 0.36rem;
+  }
+  .actions .icon {
+    width: 1rem;
+    height: 1rem;
+  }
+  .game {
+    padding: 1.2rem;
+  }
+  .league h3 {
+    max-width: 9rem;
+  }
+  .game p {
+    max-width: 9rem;
+  }
+}
+@media (max-width: 355px) {
+  .actions .btn {
+    width: 100%;
+  }
+}

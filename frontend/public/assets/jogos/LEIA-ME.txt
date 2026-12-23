@@ -1,0 +1,23 @@
+IMAGENS DOS JOGOS (opcional)
+
+Coloque nesta pasta uma imagem .jpg para cada jogo, com EXATAMENTE estes nomes.
+Se a imagem existir, o card do jogo mostra ela de fundo. Se nao existir, o card fica no estilo de cor e sigla.
+Tamanho ideal: 800 x 450 pixels (formato paisagem), ate ~150 KB cada.
+Use imagens que voces tenham direito de usar (por exemplo, kits de imprensa oficiais dos jogos).
+
+valorant.jpg
+league-of-legends.jpg
+teamfight-tactics.jpg
+counter-strike-2.jpg
+project-zomboid.jpg
+peak.jpg
+minecraft.jpg
+roblox.jpg
+r-e-p-o.jpg
+epic-seven.jpg
+gta-vi.jpg
+where-winds-meet.jpg
+
+VERSAO DE DIA (opcional, para o tema claro)
+Use o mesmo nome com "-dia" no final. Ex.: valorant-dia.jpg, league-of-legends-dia.jpg
+Se a versao de dia nao existir, o tema claro usa a imagem de noite.

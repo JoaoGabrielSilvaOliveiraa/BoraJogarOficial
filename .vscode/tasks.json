@@ -1,0 +1,27 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Build API",
+      "type": "process",
+      "command": "dotnet",
+      "args": ["build", "backend/src/BeyondTheGame.API"],
+      "problemMatcher": "$msCompile"
+    },
+    {
+      "label": "Vite",
+      "type": "shell",
+      "command": "npm run dev -- --host 127.0.0.1",
+      "options": { "cwd": "${workspaceFolder}/frontend", "env": { "NO_COLOR": "1" } },
+      "isBackground": true,
+      "problemMatcher": {
+        "owner": "vite",
+        "pattern": { "regexp": "^(.*):(\\d+):(\\d+): (.+)$", "file": 1, "line": 2, "column": 3, "message": 4 },
+        "background": {
+          "activeOnStart": true, "beginsPattern": ".*VITE.*", "endsPattern": ".*Local:.*5173.*"
+        }
+      }
+    },
+    { "label": "Start development", "dependsOn": ["Build API", "Vite"], "dependsOrder": "sequence" }
+  ]
+}

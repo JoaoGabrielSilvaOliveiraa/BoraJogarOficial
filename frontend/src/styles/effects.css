@@ -1,0 +1,109 @@
+#sky,
+#fx,
+#ann {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 0;
+}
+#sky {
+  z-index: 0;
+}
+#fx,
+#ann {
+  z-index: 20;
+}
+#ann {
+  display: grid;
+  place-items: center;
+}
+#ann b {
+  color: var(--gold);
+  text-shadow: 0 0 32px #d9801f66;
+  font: 800 clamp(3rem, 11vw, 8rem)/1 var(--head);
+  animation: announce 1.9s both;
+}
+#toast {
+  position: fixed;
+  left: 50%;
+  top: 90px;
+  z-index: 21;
+  translate: -50% -20px;
+  opacity: 0;
+  pointer-events: none;
+  max-width: 90vw;
+  width: max-content;
+  padding: 0.8rem 1.3rem;
+  border-radius: 14px;
+  background: #0a0f20f5;
+  border: 1px solid #f2c14e66;
+  color: #fff3cf;
+  font-weight: 600;
+  transition: 0.3s;
+}
+#toast.on {
+  opacity: 1;
+  translate: -50% 0;
+}
+.dragon.roar img {
+  animation: roar 0.7s ease-out;
+}
+.dragon.red img {
+  filter: drop-shadow(0 0 55px #ff3b3baa) hue-rotate(-25deg) saturate(1.4);
+}
+@keyframes rise {
+  0%,
+  100% {
+    opacity: 0;
+  }
+  12% {
+    opacity: 1;
+  }
+  100% {
+    transform: translate(-22px, -360px);
+  }
+}
+@keyframes float {
+  50% {
+    translate: 0 -8px;
+  }
+}
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+@keyframes roar {
+  20% {
+    transform: scale(1.08) rotate(-2deg);
+  }
+  40% {
+    transform: scale(1.04) rotate(2deg);
+  }
+  60% {
+    transform: scale(1.07) rotate(-1deg);
+  }
+}
+@keyframes announce {
+  0%,
+  100% {
+    opacity: 0;
+    transform: scale(0.6) skewX(-8deg);
+  }
+  15%,
+  75% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}

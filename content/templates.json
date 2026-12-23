@@ -1,0 +1,721 @@
+[
+  {
+    "id": "truck",
+    "top": "BEEP BEEP\nENTREGA DE\n-20 RR",
+    "game": "both",
+    "category": "Clássicos",
+    "name": "Caminhão BEEP BEEP",
+    "type": "truck",
+    "bottom": "direto pro seu elo"
+  },
+  {
+    "id": "train",
+    "art": "train",
+    "top": "PROXIMA PARADA:",
+    "game": "valorant",
+    "category": "Clássicos",
+    "name": "Trem do -20 RR",
+    "type": "art",
+    "bottom": "FERRO 1"
+  },
+  {
+    "id": "tank",
+    "art": "tank",
+    "top": "ENTREGA ESPECIAL",
+    "game": "valorant",
+    "category": "Clássicos",
+    "name": "Tanque do -20 RR",
+    "type": "art",
+    "bottom": "-20 RR PRO SEU ELO"
+  },
+  {
+    "id": "bar",
+    "top": "BAIXANDO -20 RR",
+    "game": "valorant",
+    "category": "Clássicos",
+    "name": "Barra de download",
+    "type": "bar",
+    "bottom": "ERRO FATAL:\nSEU ELO NAO AGUENTOU",
+    "progress": 99
+  },
+  {
+    "id": "barlol",
+    "top": "BAIXANDO -20 PDL",
+    "game": "lol",
+    "category": "Clássicos",
+    "name": "Barra de download (PDL)",
+    "type": "bar",
+    "bottom": "ERRO: ELO NAO AGUENTOU",
+    "progress": 99
+  },
+  {
+    "id": "uninst",
+    "top": "DESINSTALANDO VALORANT",
+    "game": "valorant",
+    "category": "Clássicos",
+    "name": "Desinstalando o jogo",
+    "type": "bar",
+    "bottom": "COMPLETO!\nvai jogar lolzinho",
+    "progress": 100
+  },
+  {
+    "id": "err",
+    "top": "GOOGLE",
+    "game": "both",
+    "category": "Clássicos",
+    "name": "Pesquisa sem resultado",
+    "type": "search",
+    "middle": "como subir de elo",
+    "bottom": "Nenhum resultado\nencontrado pra sua busca"
+  },
+  {
+    "id": "days",
+    "top": "DIAS SEM SER TOXICO:",
+    "game": "both",
+    "category": "Clássicos",
+    "name": "Contador: dias sem ser tóxico",
+    "type": "big",
+    "middle": "0",
+    "bottom": ""
+  },
+  {
+    "id": "lixo",
+    "art": "trash",
+    "top": "LIXO DETECTADO",
+    "game": "both",
+    "category": "Trash talk",
+    "name": "Lixo detectado",
+    "type": "art",
+    "bottom": "reciclagem em andamento"
+  },
+  {
+    "id": "bot",
+    "art": "robot",
+    "top": "BOT DETECTADO",
+    "game": "both",
+    "category": "Trash talk",
+    "name": "Bot detectado",
+    "type": "art",
+    "bottom": "ate o bot de treino\njoga melhor"
+  },
+  {
+    "id": "bronze",
+    "top": "SEU LUGAR E NO",
+    "game": "both",
+    "category": "Trash talk",
+    "name": "Volta pro bronze",
+    "type": "big",
+    "middle": "BRONZE",
+    "bottom": "volta pra casa"
+  },
+  {
+    "id": "lloss",
+    "top": "PEGA ESSE",
+    "game": "both",
+    "category": "Trash talk",
+    "name": "Pega esse L",
+    "type": "big",
+    "middle": "L",
+    "bottom": "e leva pra casa"
+  },
+  {
+    "id": "chora",
+    "top": "",
+    "game": "both",
+    "category": "Trash talk",
+    "name": "Chora mais",
+    "type": "big",
+    "middle": "CHORA",
+    "bottom": "o lenco ta no spawn"
+  },
+  {
+    "id": "tut",
+    "top": "VOCE PULOU O TUTORIAL?",
+    "game": "both",
+    "category": "Trash talk",
+    "name": "Pulou o tutorial?",
+    "type": "big",
+    "middle": "NOOB",
+    "bottom": ""
+  },
+  {
+    "id": "mira",
+    "art": "cross",
+    "top": "MIRA CALIBRADA",
+    "game": "valorant",
+    "category": "Trash talk",
+    "name": "Mira de pedreiro",
+    "type": "art",
+    "bottom": "so que nao kkkk"
+  },
+  {
+    "id": "ez",
+    "top": "",
+    "game": "both",
+    "category": "Trash talk",
+    "name": "EZ",
+    "type": "big",
+    "middle": "EZ",
+    "bottom": "nem suei"
+  },
+  {
+    "id": "ggez",
+    "top": "",
+    "game": "both",
+    "category": "Trash talk",
+    "name": "GG EZ",
+    "type": "big",
+    "middle": "GG EZ",
+    "bottom": "proxima vez treina"
+  },
+  {
+    "id": "whiff",
+    "top": "QUE",
+    "game": "valorant",
+    "category": "Trash talk",
+    "name": "Whiff",
+    "type": "big",
+    "middle": "WHIFF",
+    "bottom": "errou ate o boneco"
+  },
+  {
+    "id": "spray",
+    "top": "SO SABE DAR",
+    "game": "valorant",
+    "category": "Trash talk",
+    "name": "Só sabe dar spray",
+    "type": "big",
+    "middle": "SPRAY",
+    "bottom": "mira no chao"
+  },
+  {
+    "id": "bait",
+    "top": "MEU TIME:",
+    "game": "valorant",
+    "category": "Trash talk",
+    "name": "Baiter",
+    "type": "big",
+    "middle": "BAIT",
+    "bottom": "o ultimo a entrar"
+  },
+  {
+    "id": "save",
+    "top": "VOCE NAO E RICO",
+    "game": "valorant",
+    "category": "Trash talk",
+    "name": "Dá um save",
+    "type": "big",
+    "middle": "SAVE",
+    "bottom": "comprou vandal pra que?"
+  },
+  {
+    "id": "nota",
+    "top": "SUA NOTA:",
+    "game": "valorant",
+    "category": "Trash talk",
+    "name": "Nota 0/10",
+    "type": "big",
+    "middle": "0/10",
+    "bottom": "volta pro deathmatch"
+  },
+  {
+    "id": "low",
+    "top": "SEU ELO E",
+    "game": "valorant",
+    "category": "Trash talk",
+    "name": "Elo low",
+    "type": "big",
+    "middle": "LOW",
+    "bottom": "e a mira tambem"
+  },
+  {
+    "id": "onev1",
+    "top": "PERDEU O",
+    "game": "valorant",
+    "category": "Trash talk",
+    "name": "Perdeu o 1v1",
+    "type": "big",
+    "middle": "1V1",
+    "bottom": "pro ultimo vivo kkk"
+  },
+  {
+    "id": "tchau",
+    "top": "",
+    "game": "valorant",
+    "category": "Trash talk",
+    "name": "Tchau",
+    "type": "big",
+    "middle": "TCHAU",
+    "bottom": "foi um prazer te farmar"
+  },
+  {
+    "id": "palhaco",
+    "art": "clown",
+    "top": "QUE JOGADA",
+    "game": "valorant",
+    "category": "Trash talk",
+    "name": "Que jogada foi essa",
+    "type": "art",
+    "bottom": "foi essa?"
+  },
+  {
+    "id": "rip",
+    "art": "grave",
+    "top": "AQUI JAZ",
+    "game": "valorant",
+    "category": "Trash talk",
+    "name": "RIP sua lane",
+    "type": "art",
+    "bottom": "o seu round"
+  },
+  {
+    "id": "cinza",
+    "top": "SUA TELA FICOU",
+    "game": "lol",
+    "category": "Trash talk",
+    "name": "Tela cinza",
+    "type": "big",
+    "middle": "CINZA",
+    "bottom": "mais que colorida"
+  },
+  {
+    "id": "cs",
+    "top": "SEU FARM:",
+    "game": "lol",
+    "category": "Trash talk",
+    "name": "10 CS",
+    "type": "big",
+    "middle": "10 CS",
+    "bottom": "aos 20 minutos"
+  },
+  {
+    "id": "ward",
+    "top": "VOCE CONHECE",
+    "game": "lol",
+    "category": "Trash talk",
+    "name": "Conhece ward?",
+    "type": "big",
+    "middle": "WARD?",
+    "bottom": "custa 0 de ouro"
+  },
+  {
+    "id": "feed",
+    "top": "SEU",
+    "game": "lol",
+    "category": "Trash talk",
+    "name": "Delivery de feed",
+    "type": "big",
+    "middle": "FEED",
+    "bottom": "chegou em 20 min"
+  },
+  {
+    "id": "gank",
+    "top": "CADE O",
+    "game": "lol",
+    "category": "Trash talk",
+    "name": "Cadê o gank",
+    "type": "big",
+    "middle": "GANK",
+    "bottom": "seu jungle te largou"
+  },
+  {
+    "id": "flash",
+    "top": "CADE O",
+    "game": "lol",
+    "category": "Trash talk",
+    "name": "Cadê o flash",
+    "type": "big",
+    "middle": "FLASH",
+    "bottom": "gastou no minion?"
+  },
+  {
+    "id": "lesma",
+    "art": "snail",
+    "top": "ROTACAO DE",
+    "game": "lol",
+    "category": "Trash talk",
+    "name": "Rotação de lesma",
+    "type": "art",
+    "bottom": "lesma chegou atrasada"
+  },
+  {
+    "id": "riplane",
+    "art": "grave",
+    "top": "AQUI JAZ",
+    "game": "lol",
+    "category": "Trash talk",
+    "name": "RIP sua lane",
+    "type": "art",
+    "bottom": "a sua lane"
+  },
+  {
+    "id": "tower",
+    "top": "A TORRE MANDOU",
+    "game": "lol",
+    "category": "Trash talk",
+    "name": "A torre mandou abraço",
+    "type": "big",
+    "middle": "OI",
+    "bottom": "morreu pra ela de novo"
+  },
+  {
+    "id": "lolff",
+    "top": "JA PODE ABRIR O",
+    "game": "lol",
+    "category": "Trash talk",
+    "name": "FF 15",
+    "type": "big",
+    "middle": "FF 15",
+    "bottom": "poupa a gente"
+  },
+  {
+    "id": "uninstlol",
+    "top": "DESINSTALANDO LOL",
+    "game": "lol",
+    "category": "Clássicos",
+    "name": "Desinstalando o LoL",
+    "type": "bar",
+    "bottom": "COMPLETO!\nvai tocar grama",
+    "progress": 100
+  },
+  {
+    "id": "barao",
+    "top": "ROUBEI O",
+    "game": "lol",
+    "category": "Zoeira leve",
+    "name": "Roubei o Barão",
+    "type": "big",
+    "middle": "BARAO",
+    "bottom": "obrigado pelo buff"
+  },
+  {
+    "id": "solo",
+    "top": "TE DEI UM",
+    "game": "lol",
+    "category": "Zoeira leve",
+    "name": "Te dei um solo",
+    "type": "big",
+    "middle": "SOLO",
+    "bottom": "volta pra base"
+  },
+  {
+    "id": "penta",
+    "top": "QUE",
+    "game": "lol",
+    "category": "Elogios e GG",
+    "name": "Pentakill",
+    "type": "big",
+    "middle": "PENTA",
+    "bottom": "kill! respeita"
+  },
+  {
+    "id": "nt",
+    "top": "",
+    "game": "both",
+    "category": "Zoeira leve",
+    "name": "NT (nice try)",
+    "type": "big",
+    "middle": "NT",
+    "bottom": "quase hein kkkk"
+  },
+  {
+    "id": "rat",
+    "art": "rat",
+    "top": "RATO DETECTADO",
+    "game": "valorant",
+    "category": "Zoeira leve",
+    "name": "Rato no canto",
+    "type": "art",
+    "bottom": "sai do canto ai"
+  },
+  {
+    "id": "skull",
+    "art": "skull",
+    "top": "VOCE MORREU",
+    "game": "both",
+    "category": "Zoeira leve",
+    "name": "Caveira",
+    "type": "art",
+    "bottom": "de novo kkkk"
+  },
+  {
+    "id": "mic",
+    "art": "mic",
+    "top": "MIC MUTADO",
+    "game": "both",
+    "category": "Zoeira leve",
+    "name": "Mic mutado",
+    "type": "art",
+    "bottom": "nao escuto choro"
+  },
+  {
+    "id": "sheesh",
+    "top": "",
+    "game": "both",
+    "category": "Zoeira leve",
+    "name": "SHEESH",
+    "type": "big",
+    "middle": "SHEESH",
+    "bottom": "que bala foi essa"
+  },
+  {
+    "id": "ace",
+    "top": "QUE JOGADOR",
+    "game": "both",
+    "category": "Elogios e GG",
+    "name": "ACE",
+    "type": "big",
+    "middle": "ACE",
+    "bottom": "respeita o rei"
+  },
+  {
+    "id": "clutch",
+    "top": "",
+    "game": "both",
+    "category": "Elogios e GG",
+    "name": "Clutch",
+    "type": "big",
+    "middle": "CLUTCH",
+    "bottom": "frio igual gelo"
+  },
+  {
+    "id": "mvp",
+    "art": "crown",
+    "top": "MVP DA PARTIDA",
+    "game": "both",
+    "category": "Elogios e GG",
+    "name": "MVP (coroa)",
+    "type": "art",
+    "bottom": "carregou o time\nnas costas"
+  },
+  {
+    "id": "trophy",
+    "art": "trophy",
+    "top": "GG WP",
+    "game": "both",
+    "category": "Elogios e GG",
+    "name": "Troféu GG WP",
+    "type": "art",
+    "bottom": "jogo bonito demais"
+  },
+  {
+    "id": "joia",
+    "art": "thumbs",
+    "top": "TIME BOM",
+    "game": "both",
+    "category": "Elogios e GG",
+    "name": "Joinha",
+    "type": "art",
+    "bottom": "valeu pela partida"
+  },
+  {
+    "id": "nice",
+    "top": "",
+    "game": "both",
+    "category": "Elogios e GG",
+    "name": "NICE",
+    "type": "big",
+    "middle": "NICE",
+    "bottom": "que bala hein"
+  },
+  {
+    "id": "heart",
+    "art": "heart",
+    "top": "GG",
+    "game": "both",
+    "category": "Elogios e GG",
+    "name": "Coração (time bom)",
+    "type": "art",
+    "bottom": "time bom demais"
+  },
+  {
+    "id": "fan",
+    "top": "SOU SEU",
+    "game": "both",
+    "category": "Elogios e GG",
+    "name": "Sou seu fã",
+    "type": "big",
+    "middle": "FAN",
+    "bottom": "manda autografo"
+  },
+  {
+    "id": "diff",
+    "top": "TEAM",
+    "game": "both",
+    "category": "Trash talk",
+    "name": "Team diff",
+    "type": "big",
+    "middle": "DIFF",
+    "bottom": "nem foi justo"
+  },
+  {
+    "id": "ferro",
+    "top": "SEU RANK REAL:",
+    "game": "both",
+    "category": "Trash talk",
+    "name": "Seu rank real: Ferro",
+    "type": "big",
+    "middle": "FERRO",
+    "bottom": "aceita que doi menos"
+  },
+  {
+    "id": "lag",
+    "top": "A DESCULPA E",
+    "game": "both",
+    "category": "Trash talk",
+    "name": "Desculpa do lag",
+    "type": "big",
+    "middle": "LAG?",
+    "bottom": "ou falta de mira?"
+  },
+  {
+    "id": "onetap",
+    "art": "target",
+    "top": "1 TAP",
+    "game": "valorant",
+    "category": "Trash talk",
+    "name": "1 tap (alvo)",
+    "type": "art",
+    "bottom": "nem viu de onde veio"
+  },
+  {
+    "id": "smurf",
+    "top": "NAO E",
+    "game": "both",
+    "category": "Trash talk",
+    "name": "Não é smurf",
+    "type": "big",
+    "middle": "SMURF",
+    "bottom": "e skill mesmo"
+  },
+  {
+    "id": "ff",
+    "top": "BORA DAR",
+    "game": "valorant",
+    "category": "Trash talk",
+    "name": "Bora dar FF",
+    "type": "big",
+    "middle": "FF",
+    "bottom": "poupa a gente"
+  },
+  {
+    "id": "eco",
+    "top": "PERDEU PRO",
+    "game": "valorant",
+    "category": "Zoeira leve",
+    "name": "Perdeu no eco",
+    "type": "big",
+    "middle": "ECO",
+    "bottom": "de pistola kkkk"
+  },
+  {
+    "id": "spike",
+    "art": "bomb",
+    "top": "SPIKE PLANTADA",
+    "game": "valorant",
+    "category": "Zoeira leve",
+    "name": "Spike plantada",
+    "type": "art",
+    "bottom": "corre que da tempo"
+  },
+  {
+    "id": "afk",
+    "top": "TAVA",
+    "game": "both",
+    "category": "Zoeira leve",
+    "name": "AFK?",
+    "type": "big",
+    "middle": "AFK?",
+    "bottom": "ou era voce jogando"
+  },
+  {
+    "id": "ninja",
+    "top": "NINJA",
+    "game": "valorant",
+    "category": "Zoeira leve",
+    "name": "Ninja defuse",
+    "type": "big",
+    "middle": "DEFUSE",
+    "bottom": "nem viram eu passar"
+  },
+  {
+    "id": "ggwp",
+    "top": "",
+    "game": "both",
+    "category": "Elogios e GG",
+    "name": "GG WP",
+    "type": "big",
+    "middle": "GG WP",
+    "bottom": "foi um jogaco"
+  },
+  {
+    "id": "thrifty",
+    "top": "ROUND",
+    "game": "valorant",
+    "category": "Elogios e GG",
+    "name": "Thrifty",
+    "type": "big",
+    "middle": "THRIFTY",
+    "bottom": "virada de economia"
+  },
+  {
+    "id": "vamo",
+    "top": "BORA TIME",
+    "game": "both",
+    "category": "Elogios e GG",
+    "name": "Bora virar",
+    "type": "big",
+    "middle": "VAMO",
+    "bottom": "da pra virar!"
+  },
+  {
+    "id": "carry",
+    "top": "",
+    "game": "both",
+    "category": "Elogios e GG",
+    "name": "Carry",
+    "type": "big",
+    "middle": "CARRY",
+    "bottom": "obrigado pai"
+  },
+  {
+    "id": "hs",
+    "art": "target",
+    "top": "QUE HEADSHOT",
+    "game": "valorant",
+    "category": "Elogios e GG",
+    "name": "Que headshot",
+    "type": "art",
+    "bottom": "mira de outro mundo"
+  },
+  {
+    "id": "bj",
+    "art": "dragon",
+    "top": "BORA JOGAR",
+    "game": "both",
+    "category": "Bora Jogar",
+    "name": "Bora Jogar (dragão)",
+    "type": "art",
+    "bottom": "o reino te espera"
+  },
+  {
+    "id": "bjbig",
+    "top": "",
+    "game": "both",
+    "category": "Bora Jogar",
+    "name": "Bora Jogar (letreiro)",
+    "type": "big",
+    "middle": "BORA JOGAR",
+    "bottom": "borajogar.casa"
+  },
+  {
+    "id": "rion",
+    "top": "CRIADO POR",
+    "game": "both",
+    "category": "Bora Jogar",
+    "name": "Criado por Rion",
+    "type": "big",
+    "middle": "RION",
+    "bottom": "bora jogar"
+  }
+]

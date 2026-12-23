@@ -1,0 +1,23 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Beyond the Game",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "Start development",
+      "program": "${workspaceFolder}/backend/src/BeyondTheGame.API/bin/Debug/net10.0/BeyondTheGame.API.dll",
+      "cwd": "${workspaceFolder}/backend/src/BeyondTheGame.API",
+      "env": {
+        "ASPNETCORE_ENVIRONMENT": "Development",
+        "ASPNETCORE_URLS": "http://127.0.0.1:5100"
+      },
+      "launchSettingsProfile": "BeyondTheGame.API",
+      "serverReadyAction": {
+        "action": "openExternally",
+        "pattern": "Now listening on: (http://127\\.0\\.0\\.1:5100)",
+        "uriFormat": "http://127.0.0.1:5173/"
+      }
+    }
+  ]
+}

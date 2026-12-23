@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Staff do Bora Jogar · Quem cuida do Reino</title>
+    <meta
+      name="claude:search"
+      content="Página da staff do Bora Jogar, comunidade de jogos no Discord. Mostra o fundador Rion com avatar, cargo, nick do Discord e Riot ID com botões de copiar e links de perfil, explica como falar com a staff e reserva espaço para os Arcanos (ADM) e Guardiões (MOD). Visual noturno azul-escuro com dourado."
+    />
+    <meta
+      name="description"
+      content="Conheça a staff do Bora Jogar: quem cuida do servidor, os cargos Arcano e Guardião e como entrar em contato pelo Discord."
+    />
+
+    <meta name="theme-color" content="#f2c14e" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Bora Jogar" />
+    <meta property="og:locale" content="pt_BR" />
+
+    <meta
+      property="og:title"
+      content="Staff do Bora Jogar · Quem cuida do Reino"
+    />
+    <meta
+      property="og:description"
+      content="Quem cuida do servidor e como falar com a staff."
+    />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="/assets/img/logo.webp" />
+    <script>
+      try {
+        if (localStorage.getItem("bj-theme") === "light")
+          document.documentElement.setAttribute("data-bj", "light");
+      } catch (e) {}
+    </script>
+
+    <link rel="stylesheet" href="/assets/css/base.css" />
+    <link rel="stylesheet" href="/assets/css/staff.css" />
+    <link rel="stylesheet" href="/assets/css/btg.css" />
+  </head>
+  <body>
+    <nav aria-label="Principal">
+      <div class="bar">
+        <a class="mark" href="/" aria-label="Bora Jogar, início"
+          ><img
+            src="/assets/img/logo.webp"
+            alt=""
+            width="34"
+            height="38"
+          /><span>Beyond the Game</span></a
+        >
+        <div class="links">
+          <a class="opt" href="/">Início</a
+          ><a class="opt2" href="/comunidade.html">Comunidade</a
+          ><a class="opt2" href="/ferramentas.html">Ferramentas</a
+          ><a class="hl" href="/arcade.html">ASCII</a>
+        </div>
+        <button class="tt" id="tt" aria-label="Mudar para o tema claro">
+          <svg
+            class="sun"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+          >
+            <circle cx="12" cy="12" r="4.2" fill="currentColor" />
+            <path
+              d="M12 2v2.5M12 19.5V22M4.2 4.2l1.8 1.8M18 18l1.8 1.8M2 12h2.5M19.5 12H22M4.2 19.8 6 18M18 6l1.8-1.8"
+            /></svg
+          ><svg class="moon" viewBox="0 0 24 24" fill="currentColor">
+            <path
+              d="M20.5 14.6A8.5 8.5 0 0 1 9.4 3.5a8.5 8.5 0 1 0 11.1 11.1z"
+            />
+          </svg>
+        </button>
+        <a
+          class="btn mag"
+          href="https://discord.com/invite/uwJ9pJM4Wn"
+          target="_blank"
+          rel="noopener"
+          >Entrar no Discord</a
+        >
+      </div>
+    </nav>
+
+    <header class="top">
+      <div class="wrap">
+        <span class="eyebrow rv"><i></i>Staff</span>
+        <h1 class="rv">Quem cuida do <span class="gold">Reino</span>.</h1>
+        <p class="rv">
+          Precisa de ajuda, quer sugerir algo ou reportar um problema? Aqui está
+          quem cuida do Bora Jogar e como falar com cada um.
+        </p>
+        <div class="roles rv">
+          <span class="role"><i style="background: #f2c14e"></i>Fundador</span
+          ><span class="role"
+            ><i style="background: #7c5cff"></i>Arcano · ADM</span
+          ><span class="role"
+            ><i style="background: #3ddc84"></i>Guardião · MOD</span
+          >
+        </div>
+      </div>
+    </header>
+
+    <main class="wrap" style="padding-top: 30px">
+      <article class="glass card rv">
+        <img
+          class="av"
+          data-profile="rion"
+          src="/assets/img/rion.webp"
+          alt="Avatar do Rion"
+          width="132"
+          height="132"
+        />
+        <div>
+          <h2><a href="/rion.html">Rion · José</a></h2>
+          <div class="tags">
+            <span class="tag">👑 Fundador</span
+            ><span class="tag adm">Arcano · ADM</span>
+          </div>
+          <p>
+            Configurou os canais do Discord e criou o gerador de ASCII e as
+            ferramentas do grupo. Joga de tudo, mas o coração é Riot.
+          </p>
+          <div class="ids" id="ids"></div>
+          <div class="links2">
+            <a
+              class="btn ghost"
+              href="https://tracker.gg/valorant/profile/riot/BTG%20Rion%23BTG/overview"
+              target="_blank"
+              rel="noopener"
+              >Perfil no tracker.gg (Valorant)</a
+            >
+            <a
+              class="btn ghost"
+              href="https://www.op.gg/summoners/br/BTG%20Rion-BTG"
+              target="_blank"
+              rel="noopener"
+              >Perfil no op.gg (LoL)</a
+            >
+          </div>
+        </div>
+      </article>
+
+      <div class="grid2">
+        <article class="glass rv">
+          <h2>Dio · João Gabriel</h2>
+          <p>
+            Fundador e desenvolvedor do site. Cuida dos bots e da integração com
+            a comunidade.
+          </p>
+          <a class="btn ghost" href="/dio.html">Conhecer o Dio</a>
+        </article>
+        <article class="glass rv">
+          <h2>Jeen · Helena</h2>
+          <p>
+            Fundadora. Jogou as primeiras partidas com Dio e Rion, antes de o
+            grupo crescer.
+          </p>
+          <a class="btn ghost" href="/jeen.html">Conhecer a Jeen</a>
+        </article>
+        <article class="glass rv">
+          <div class="ghosts"><i></i><i></i><i></i><i></i><i></i></div>
+          <h3>Arcanos e Guardiões</h3>
+          <p style="margin: 0">
+            Os ADMs e MODs vão aparecer aqui assim que toparem. Enquanto isso,
+            dá pra achar todos eles pelo cargo dentro do servidor.
+          </p>
+        </article>
+        <article class="glass rv">
+          <h3>Como falar com a staff</h3>
+          <ol>
+            <li>Entre no servidor pelo botão "Entrar no Discord".</li>
+            <li>
+              Procure alguém com o cargo <b>Arcano</b> (ADM) ou
+              <b>Guardião</b> (MOD).
+            </li>
+            <li>
+              Mande mensagem explicando o que precisa. Pra denúncia, mande print
+              junto.
+            </li>
+          </ol>
+        </article>
+      </div>
+    </main>
+
+    <section class="join">
+      <div class="wrap">
+        <div class="glass rv">
+          <img
+            src="/assets/img/logo-lg.webp"
+            alt="Logo do Bora Jogar: dragão dourado sob um céu estrelado"
+            width="120"
+            height="132"
+            loading="lazy"
+          />
+          <div>
+            <h2>Sinta-se em casa. <span class="gold">Bora jogar?</span></h2>
+            <p>Qualquer dúvida, a staff está no Discord.</p>
+          </div>
+          <a
+            class="btn mag"
+            href="https://discord.com/invite/uwJ9pJM4Wn"
+            target="_blank"
+            rel="noopener"
+            >Entrar no Discord</a
+          >
+        </div>
+      </div>
+    </section>
+    <footer>
+      <div class="wrap btg-links">
+        <a href="/reino.html">O Reino</a><a href="/equipe.html">Equipe</a
+        ><a href="/geradores.html">Geradores</a
+        ><a href="/conquistas.html">Conquistas</a
+        ><a href="/privacidade.html">Privacidade</a>
+      </div>
+      <div class="wrap">
+        <span
+          >Ferramentas de <b style="color: var(--gold)">Rion</b> ·
+          <a href="/fundadores.html">Fundadores</a> · Bora Jogar ·
+          <a href="/">Início</a> · <a href="/ferramentas.html">Ferramentas</a> ·
+          <a href="/arcade.html">Gerador ASCII</a> ·
+          <a href="/termos.html">Termos e privacidade</a></span
+        ><span
+          >Projeto de fã, sem ligação com a Riot Games ou com os outros jogos
+          citados.</span
+        >
+      </div>
+    </footer>
+
+    <!-- núcleo: o mesmo em todas as páginas, nesta ordem -->
+    <script src="/assets/js/nucleo/base.js"></script>
+    <script src="/assets/js/nucleo/conta.js"></script>
+    <script src="/assets/js/nucleo/sons.js"></script>
+    <script src="/assets/js/nucleo/efeitos.js"></script>
+    <script src="/assets/js/nucleo/ceu.js"></script>
+    <script src="/assets/js/nucleo/menu-celular.js"></script>
+    <script src="/assets/js/nucleo/segredos.js"></script>
+    <script src="/assets/js/staff/app.js"></script>
+  </body>
+</html>

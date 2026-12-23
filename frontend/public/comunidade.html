@@ -1,0 +1,462 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Comunidade do Bora Jogar · Miras e ASCII da galera</title>
+    <meta
+      name="description"
+      content="Miras do Valorant, desenhos de ASCII e clipes publicados pela comunidade do Bora Jogar. Entre na sua conta para publicar, curtir e copiar."
+    />
+
+    <meta name="theme-color" content="#f2c14e" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Bora Jogar" />
+    <meta property="og:locale" content="pt_BR" />
+
+    <meta
+      property="og:title"
+      content="Comunidade do Bora Jogar · Miras e ASCII da galera"
+    />
+    <meta
+      property="og:description"
+      content="Miras e desenhos de ASCII feitos pela galera. Copie, curta e publique os seus."
+    />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="/assets/img/logo.webp" />
+    <script>
+      try {
+        if (localStorage.getItem("bj-theme") === "light")
+          document.documentElement.setAttribute("data-bj", "light");
+      } catch (e) {}
+    </script>
+
+    <link rel="stylesheet" href="/assets/css/base.css" />
+    <link rel="stylesheet" href="/assets/css/comunidade.css" />
+    <link rel="stylesheet" href="/assets/css/btg.css" />
+  </head>
+  <body>
+    <nav aria-label="Principal">
+      <div class="bar">
+        <a class="mark" href="/" aria-label="Bora Jogar, início"
+          ><img
+            src="/assets/img/logo.webp"
+            alt=""
+            width="34"
+            height="38"
+          /><span>Beyond the Game</span></a
+        >
+        <div class="links">
+          <a class="opt" href="/">Início</a
+          ><a class="opt2" href="/comunidade.html" aria-current="page"
+            >Comunidade</a
+          ><a class="opt2" href="/ferramentas.html">Ferramentas</a
+          ><a class="hl" href="/arcade.html">ASCII</a>
+        </div>
+        <button class="tt" id="tt" aria-label="Mudar para o tema claro">
+          <svg
+            class="sun"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+          >
+            <circle cx="12" cy="12" r="4.2" fill="currentColor" />
+            <path
+              d="M12 2v2.5M12 19.5V22M4.2 4.2l1.8 1.8M18 18l1.8 1.8M2 12h2.5M19.5 12H22M4.2 19.8 6 18M18 6l1.8-1.8"
+            /></svg
+          ><svg class="moon" viewBox="0 0 24 24" fill="currentColor">
+            <path
+              d="M20.5 14.6A8.5 8.5 0 0 1 9.4 3.5a8.5 8.5 0 1 0 11.1 11.1z"
+            />
+          </svg>
+        </button>
+        <a
+          class="btn mag"
+          href="https://discord.com/invite/uwJ9pJM4Wn"
+          target="_blank"
+          rel="noopener"
+          >Entrar no Discord</a
+        >
+      </div>
+    </nav>
+
+    <header class="top">
+      <div class="wrap">
+        <span class="eyebrow rv"><i></i>Comunidade</span>
+        <h1 class="rv">
+          Feito pela <span class="gold">galera do Reino</span>.
+        </h1>
+        <p class="rv">
+          Miras, desenhos de ASCII e clipes publicados por quem é do Bora Jogar.
+          Copie, curta e publique os seus.
+        </p>
+
+        <!-- Barra da conta: preenchida pelo comunidade.js -->
+        <div class="conta glass rv" id="conta" aria-live="polite">
+          <div class="conta-off" id="conta-off">
+            <a class="btn gold" href="/entrar.html?volta=comunidade" id="entrar"
+              >Entrar</a
+            >
+            <p class="mini">
+              Use sua conta do site para publicar, comentar e curtir.
+              <a href="/cadastro.html">Criar conta</a> ·
+              <a href="/termos.html">Regras</a>
+            </p>
+          </div>
+          <div class="conta-on hide" id="conta-on">
+            <img class="av" id="eu-av" alt="" width="44" height="44" />
+            <div class="quem">
+              <b id="eu-nome"></b>
+              <span class="papel hide" id="eu-papel"></span>
+            </div>
+            <div class="acoes">
+              <button class="btn" id="b-publicar">+ Publicar</button>
+              <button class="btn ghost" id="b-perfil">Meu perfil</button>
+              <button class="btn ghost" id="b-conta">Minha conta</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="seg tabs rv" role="tablist" aria-label="Tipo de publicação">
+          <button role="tab" data-aba="mira" aria-pressed="true">Miras</button
+          ><button role="tab" data-aba="ascii" aria-pressed="false">
+            ASCII</button
+          ><button role="tab" data-aba="clipe" aria-pressed="false">
+            Clipes</button
+          ><button
+            role="tab"
+            data-aba="mod"
+            aria-pressed="false"
+            class="hide"
+            id="aba-mod"
+          >
+            Moderação
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="wrap">
+      <!-- Destaques da semana: preenchido pelo comunidade/perfil.js -->
+      <section class="destaques hide" id="destaques" aria-labelledby="dest-t">
+        <div class="dest-topo">
+          <h2 id="dest-t">⭐ Destaques da semana</h2>
+          <p class="hint">
+            Em cada tipo, o post que mais recebeu curtidas nos últimos 7 dias.
+          </p>
+        </div>
+        <div class="grade" id="dest-lista"></div>
+      </section>
+      <div class="filtros" id="filtros">
+        <div class="chips" id="f-ordem" aria-label="Ordem">
+          <button data-v="novos" aria-pressed="true">Mais novos</button
+          ><button data-v="curtidas" aria-pressed="false">Mais curtidos</button>
+        </div>
+        <div class="chips hide" id="f-jogo" aria-label="Jogo">
+          <button data-v="" aria-pressed="true">Todos</button
+          ><button data-v="valorant" aria-pressed="false">Valorant</button
+          ><button data-v="lol" aria-pressed="false">LoL</button>
+        </div>
+      </div>
+
+      <p class="aviso hide" id="aviso" role="status"></p>
+      <div class="grade" id="lista" aria-live="polite"></div>
+      <div class="vazio hide" id="vazio">
+        <p>Nada por aqui ainda. Que tal ser a primeira pessoa a publicar? 🐉</p>
+      </div>
+      <div class="mais">
+        <button class="btn ghost hide" id="b-mais">Carregar mais</button>
+      </div>
+    </main>
+
+    <!-- ===== JANELA: PERFIL PÚBLICO (comunidade/perfil.js) ===== -->
+    <dialog
+      class="janela janela-perfil"
+      id="dlg-perfil"
+      aria-labelledby="perfil-nome"
+    >
+      <div class="jan-topo">
+        <div class="perfil-cab">
+          <img id="perfil-av" alt="" width="72" height="72" />
+          <div>
+            <h2 id="perfil-nome"></h2>
+            <p class="hint" id="perfil-desde"></p>
+          </div>
+        </div>
+        <button
+          class="fechar"
+          type="button"
+          id="perfil-fechar"
+          aria-label="Fechar"
+        >
+          ✕
+        </button>
+      </div>
+      <div class="perfil-numeros" id="perfil-numeros"></div>
+      <h3>Selos <small id="perfil-selos-conta"></small></h3>
+      <ul class="selos" id="perfil-selos"></ul>
+      <div id="perfil-recordes-box">
+        <h3>Recordes</h3>
+        <div class="perfil-numeros" id="perfil-recordes"></div>
+      </div>
+      <h3>Publicações</h3>
+      <div class="grade" id="perfil-posts"></div>
+      <p class="hint hide" id="perfil-vazio">Ainda não publicou nada.</p>
+    </dialog>
+
+    <!-- ===== JANELA: POST ABERTO EM TAMANHO GRANDE + COMENTÁRIOS (comunidade/comentarios.js) ===== -->
+    <dialog
+      class="janela janela-post"
+      id="dlg-coment"
+      aria-labelledby="coment-post-t"
+    >
+      <div class="jan-topo">
+        <h2 id="coment-post-t"></h2>
+        <button
+          class="fechar"
+          type="button"
+          id="coment-fechar"
+          aria-label="Fechar"
+        >
+          ✕
+        </button>
+      </div>
+      <div class="post-grande" id="post-grande"></div>
+      <div class="post-grande-info" id="post-info"></div>
+      <h3 id="coment-t">Comentários</h3>
+      <ul class="comentarios" id="coment-lista" aria-live="polite"></ul>
+      <form id="coment-form" class="coment-form">
+        <input
+          type="text"
+          id="coment-texto"
+          maxlength="280"
+          placeholder="Escreva um comentário…"
+          autocomplete="off"
+          aria-label="Seu comentário"
+        />
+        <button class="btn" type="submit">Enviar</button>
+      </form>
+      <p class="hint" id="coment-dica"></p>
+    </dialog>
+
+    <!-- ===== JANELA: PUBLICAR ===== -->
+    <dialog class="janela" id="dlg-publicar" aria-labelledby="pub-t">
+      <form method="dialog" id="f-publicar" novalidate>
+        <div class="jan-topo">
+          <h2 id="pub-t">Publicar na Comunidade</h2>
+          <button class="fechar" value="cancelar" aria-label="Fechar">✕</button>
+        </div>
+        <div class="seg" id="pub-tipo">
+          <button type="button" data-v="mira" aria-pressed="true">Mira</button
+          ><button type="button" data-v="ascii" aria-pressed="false">
+            ASCII</button
+          ><button type="button" data-v="clipe" aria-pressed="false">
+            Clipe
+          </button>
+        </div>
+
+        <label for="pub-titulo">Título</label>
+        <input
+          type="text"
+          id="pub-titulo"
+          maxlength="40"
+          placeholder="Ex.: Mira do clutch"
+          required
+        />
+
+        <div id="pub-mira">
+          <label for="pub-codigo">Código da mira</label>
+          <input
+            type="text"
+            id="pub-codigo"
+            placeholder="0;P;c;5;o;1;0t;1;0l;3;0o;2;0a;1;0f;0;1b;0"
+          />
+          <p class="hint">
+            No Valorant: Configurações → Mira → ícone de exportar. Ou monte uma
+            no
+            <a href="/ferramentas.html#mira">montador de mira</a>.
+          </p>
+          <canvas
+            id="pub-prev"
+            width="160"
+            height="160"
+            class="mira-prev"
+            aria-label="Prévia da mira"
+          ></canvas>
+        </div>
+
+        <div id="pub-clipe" class="hide">
+          <label for="pub-link">Link do clipe</label>
+          <input
+            type="url"
+            id="pub-link"
+            placeholder="Link do YouTube, Twitch, Medal ou mensagem do Discord"
+          />
+          <p class="hint">
+            Aceita vídeos do <b>YouTube</b> (inclusive Shorts), clipes e vídeos
+            da <b>Twitch</b>, clipes do <b>Medal</b> e links de mensagens do
+            <b>Discord do Bora Jogar</b> (essas abrem no Discord). O vídeo
+            continua lá: aqui só aparece o player deles.
+          </p>
+          <div class="clipe-prev" id="pub-clipe-prev"></div>
+        </div>
+
+        <div id="pub-ascii" class="hide">
+          <div class="linha2">
+            <div>
+              <label for="pub-jogo">Chat do jogo</label>
+              <select id="pub-jogo">
+                <option value="valorant">Valorant (26 colunas)</option>
+                <option value="lol">LoL (25 colunas, até 7 linhas)</option>
+              </select>
+            </div>
+            <div>
+              <label for="pub-preencher">Completar linhas curtas com</label>
+              <select id="pub-preencher">
+                <option value="░">░</option>
+                <option value="▒">▒</option>
+                <option value="▓">▓</option>
+                <option value="⠀">espaço invisível (⠀)</option>
+                <option value=".">.</option>
+              </select>
+            </div>
+          </div>
+          <label for="pub-desenho">Desenho</label>
+          <textarea
+            id="pub-desenho"
+            rows="8"
+            spellcheck="false"
+            placeholder="Cole aqui o desenho feito no gerador"
+          ></textarea>
+          <p class="hint" id="pub-contagem"></p>
+          <pre class="art" id="pub-arte" aria-label="Prévia do desenho"></pre>
+        </div>
+
+        <p class="erro hide" id="pub-erro" role="alert"></p>
+        <p class="hint">
+          Sua publicação aparece com seu apelido do site. Nada +18, ofensivo ou
+          spam.
+        </p>
+        <div class="jan-acoes">
+          <button class="btn ghost" value="cancelar">Cancelar</button>
+          <button class="btn" type="button" id="pub-enviar">Publicar</button>
+        </div>
+      </form>
+    </dialog>
+
+    <!-- ===== JANELA: MINHA CONTA ===== -->
+    <dialog class="janela" id="dlg-conta" aria-labelledby="conta-t">
+      <form method="dialog">
+        <div class="jan-topo">
+          <h2 id="conta-t">Minha conta</h2>
+          <button class="fechar" aria-label="Fechar">✕</button>
+        </div>
+        <p>
+          <a href="/conta.html">Editar meu cadastro</a> ·
+          <a href="/conquistas.html">Minhas conquistas</a> ·
+          <a href="/privacidade.html">Ver a política de privacidade</a>.
+        </p>
+        <div class="lista-acoes">
+          <a class="btn ghost" href="/api/conta/dados" download
+            >⬇ Baixar meus dados</a
+          >
+          <button class="btn ghost" type="button" id="b-sair">
+            Sair da conta
+          </button>
+          <details>
+            <summary>Excluir conta</summary>
+            <label
+              >Senha atual<input
+                type="password"
+                id="delete-password"
+                autocomplete="current-password"
+                maxlength="128"
+            /></label>
+            <button class="btn perigo" type="button" id="b-apagar-conta">
+              Apagar minha conta
+            </button>
+            <p id="delete-error" role="alert"></p>
+          </details>
+        </div>
+        <p class="hint">
+          A exclusão permanente remove publicações, comentários, curtidas,
+          recordes e conquistas. Faça o download antes de excluir.
+        </p>
+      </form>
+    </dialog>
+
+    <!-- ===== JANELA: DENUNCIAR ===== -->
+    <dialog class="janela" id="dlg-denunciar" aria-labelledby="den-t">
+      <form method="dialog" id="f-denunciar">
+        <div class="jan-topo">
+          <h2 id="den-t">Denunciar publicação</h2>
+          <button class="fechar" value="cancelar" aria-label="Fechar">✕</button>
+        </div>
+        <p>
+          O que tem de errado? A moderação vai olhar. Com 3 denúncias, a
+          publicação some até ser revisada.
+        </p>
+        <div class="motivos">
+          <label class="chk"
+            ><input type="radio" name="motivo" value="ofensivo" /> Ofensivo ou
+            preconceituoso</label
+          >
+          <label class="chk"
+            ><input type="radio" name="motivo" value="nsfw" /> Conteúdo
+            +18</label
+          >
+          <label class="chk"
+            ><input type="radio" name="motivo" value="spam" /> Spam ou
+            cópia</label
+          >
+          <label class="chk"
+            ><input type="radio" name="motivo" value="outro" /> Outro
+            motivo</label
+          >
+        </div>
+        <div class="jan-acoes">
+          <button class="btn ghost" value="cancelar">Cancelar</button>
+          <button class="btn perigo" value="enviar">Denunciar</button>
+        </div>
+      </form>
+    </dialog>
+
+    <footer>
+      <div class="wrap btg-links">
+        <a href="/reino.html">O Reino</a><a href="/equipe.html">Equipe</a
+        ><a href="/geradores.html">Geradores</a
+        ><a href="/conquistas.html">Conquistas</a
+        ><a href="/privacidade.html">Privacidade</a>
+      </div>
+      <div class="wrap">
+        <span
+          >Ferramentas de <b style="color: var(--gold)">Rion</b> ·
+          <a href="/fundadores.html">Fundadores</a> · Bora Jogar ·
+          <a href="/">Início</a> · <a href="/ferramentas.html">Ferramentas</a> ·
+          <a href="/arcade.html">Gerador ASCII</a> ·
+          <a href="/termos.html">Termos e privacidade</a></span
+        ><span
+          >Projeto de fã, sem ligação com a Riot Games ou com os outros jogos
+          citados.</span
+        >
+      </div>
+    </footer>
+
+    <!-- núcleo: o mesmo em todas as páginas, nesta ordem -->
+    <script src="/assets/js/nucleo/base.js"></script>
+    <script src="/assets/js/nucleo/conta.js"></script>
+    <script src="/assets/js/nucleo/sons.js"></script>
+    <script src="/assets/js/nucleo/efeitos.js"></script>
+    <script src="/assets/js/nucleo/ceu.js"></script>
+    <script src="/assets/js/nucleo/menu-celular.js"></script>
+    <script src="/assets/js/nucleo/segredos.js"></script>
+    <script src="/assets/js/compartilhado/mira-nucleo.js"></script>
+    <script src="/assets/js/comunidade/clipes.js"></script>
+    <script src="/assets/js/comunidade/app.js"></script>
+    <script src="/assets/js/comunidade/perfil.js"></script>
+    <script src="/assets/js/comunidade/comentarios.js"></script>
+  </body>
+</html>

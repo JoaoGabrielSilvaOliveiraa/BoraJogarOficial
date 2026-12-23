@@ -1,0 +1,72 @@
+@font-face {
+  font-family: Sora;
+  src: url(/assets/fonts/sora.woff2) format("woff2");
+  font-weight: 100 800;
+  font-display: swap;
+}
+@font-face {
+  font-family: Inter;
+  src: url(/assets/fonts/inter.woff2) format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+}
+.btg-links {
+  justify-content: flex-start;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.2rem;
+  padding-bottom: 1.5rem;
+}
+.btg-links a:hover {
+  color: var(--gold);
+}
+#nav-conta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+#nav-conta.logado {
+  width: 40px;
+  height: 40px;
+  border: 1px solid var(--gold);
+  font-weight: bold;
+  border-radius: 50%;
+  color: var(--gold);
+}
+#delete-error {
+  color: #e96e6e;
+}
+#dlg-conta summary {
+  cursor: pointer;
+  padding: 0.8rem;
+}
+#dlg-conta input {
+  margin: 0.6rem 0;
+}
+@media (max-width: 430px) {
+  nav .mark span {
+    font-size: 0.92rem;
+  }
+  nav .bar {
+    gap: 0.45rem;
+  }
+  #nav-conta:not(.logado) {
+    width: auto;
+    padding: 0.5rem;
+  }
+}
+@media (max-width: 360px) {
+  nav .mark span {
+    display: none;
+  }
+}
+
+html,
+body {
+  max-width: 100%;
+  overflow-x: clip;
+}
+img[data-profile] {
+  object-fit: cover;
+}

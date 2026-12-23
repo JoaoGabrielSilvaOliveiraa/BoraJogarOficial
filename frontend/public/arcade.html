@@ -1,0 +1,818 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Bora Jogar · Gerador de ASCII pro Valorant e LoL</title>
+    <meta
+      name="description"
+      content="Gerador grátis de ASCII art pro chat do Valorant e do LoL: letras grandes, mais de 70 modelos de trash talk, zoeira e GG, imagem em blocos, artes com emoji e frases pro lobby. Criado por Rion · Bora Jogar."
+    />
+
+    <meta name="theme-color" content="#f2c14e" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Bora Jogar" />
+    <meta property="og:locale" content="pt_BR" />
+
+    <meta
+      property="og:title"
+      content="Bora Jogar · Gerador de ASCII pro Valorant e LoL"
+    />
+    <meta
+      property="og:description"
+      content="Tire onda dos amigos e inimigos com ASCII art no chat do Valorant e do LoL. Mais de 70 modelos, tudo no tamanho certo do chat."
+    />
+
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="Dragão dourado do Bora Jogar com o texto Gerador de ASCII art pro chat do Valorant e do LoL"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="Bora Jogar · Gerador de ASCII pro Valorant e LoL"
+    />
+    <meta
+      name="twitter:description"
+      content="Tire onda dos amigos e inimigos com ASCII art no chat do Valorant e do LoL."
+    />
+
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="icon" href="/assets/img/logo.webp" />
+
+    <meta
+      name="claude:search"
+      content="Landing page do servidor Bora Jogar com um gerador de ASCII art para o chat do Valorant. Tem letras grandes em blocos, texto em faixa, modelos prontos, conversão de imagem em blocos e modelos salvos, com prévia em linhas de 26 caracteres e botão de copiar. Visual noturno azul-escuro com dourado, céu de estrelas animado, dragão dourado do servidor com brasas e órbitas, painéis de vidro e animações de rolagem no estilo de sites feitos no Framer. Também tem uma seção de zoeira no League of Legends com frases pro lobby e pós-jogo e dicas do que fazer na partida."
+    />
+    <script>
+      try {
+        if (localStorage.getItem("bj-theme") === "light")
+          document.documentElement.setAttribute("data-bj", "light");
+      } catch (e) {}
+    </script>
+
+    <link rel="stylesheet" href="/assets/css/base.css" />
+    <link rel="stylesheet" href="/assets/css/gerador.css" />
+    <link rel="stylesheet" href="/assets/css/btg.css" />
+  </head>
+  <body>
+    <nav aria-label="Principal">
+      <div class="bar">
+        <a class="mark" href="/" aria-label="Bora Jogar, início"
+          ><img
+            src="/assets/img/logo.webp"
+            alt=""
+            width="34"
+            height="38"
+          /><span>Beyond the Game</span></a
+        >
+        <div class="links">
+          <a class="opt" href="/">Início</a
+          ><a class="opt2" href="/comunidade.html">Comunidade</a
+          ><a class="opt2" href="/ferramentas.html">Ferramentas</a
+          ><a class="hl" href="/arcade.html" aria-current="page">ASCII</a>
+        </div>
+        <button class="tt" id="tt" aria-label="Mudar para o tema claro">
+          <svg
+            class="sun"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+          >
+            <circle cx="12" cy="12" r="4.2" fill="currentColor" />
+            <path
+              d="M12 2v2.5M12 19.5V22M4.2 4.2l1.8 1.8M18 18l1.8 1.8M2 12h2.5M19.5 12H22M4.2 19.8 6 18M18 6l1.8-1.8"
+            /></svg
+          ><svg class="moon" viewBox="0 0 24 24" fill="currentColor">
+            <path
+              d="M20.5 14.6A8.5 8.5 0 0 1 9.4 3.5a8.5 8.5 0 1 0 11.1 11.1z"
+            />
+          </svg>
+        </button>
+        <a
+          class="btn mag"
+          href="https://discord.com/invite/uwJ9pJM4Wn"
+          target="_blank"
+          rel="noopener"
+          >Entrar no Discord</a
+        >
+      </div>
+    </nav>
+
+    <header class="hero" id="topo">
+      <div class="wrap">
+        <div>
+          <span class="eyebrow rv"><i></i>Criado por Rion · Bora Jogar</span>
+          <h1 class="rv">
+            Tire onda de seus amigos e/ou inimigos com textos
+            <span class="gold">ASCII</span> no chat global do Valorant!
+          </h1>
+          <p class="rv">
+            Escreva, escolha entre dezenas de modelos ou mande uma imagem. O
+            gerador monta a arte no tamanho certinho do chat, e é só copiar e
+            colar.
+          </p>
+          <div class="cta rv">
+            <a class="btn mag" href="#gerador">Gerador Valorant</a
+            ><a class="btn mag" href="#lol">Gerador LoL</a
+            ><a
+              class="btn ghost mag"
+              href="https://discord.com/invite/uwJ9pJM4Wn"
+              target="_blank"
+              rel="noopener"
+              >Conhecer o servidor</a
+            >
+          </div>
+          <div class="stats rv">
+            <div>
+              <b class="gold" id="ntpl">29</b><span>modelos prontos</span>
+            </div>
+            <div><b class="gold">26</b><span>caracteres por linha</span></div>
+            <div><b class="gold">1 clique</b><span>pra copiar</span></div>
+          </div>
+        </div>
+        <div class="dragon rv" id="dragon" aria-hidden="true">
+          <div class="orbit"></div>
+          <div class="orbit o2"></div>
+          <div class="embers" id="embers"></div>
+          <img id="dimg" src="/assets/img/dragon.webp" alt="" />
+        </div>
+      </div>
+    </header>
+
+    <section class="marq" aria-label="Exemplos de artes">
+      <div class="track" id="track"></div>
+    </section>
+
+    <section class="sec" id="gerador">
+      <div class="wrap">
+        <div class="sec-h rv">
+          <span class="eyebrow"><i></i>Gerador Valorant</span>
+          <h2>Monte a <span class="gold">arte</span>, copie e mande.</h2>
+          <p>
+            A prévia quebra as linhas igual ao chat do jogo, então o que você vê
+            aqui é o que o inimigo vai ver.
+          </p>
+        </div>
+        <div class="notice rv">
+          <span
+            ><b>Use com moderação.</b> Sem spam, uma arte por vez. Personalize
+            os textos com liberdade, mas com cautela, pra ninguém levar
+            punição.</span
+          >
+        </div>
+        <div class="app rv">
+          <section class="glass sp" aria-label="Opções">
+            <div class="tabs" role="group" aria-label="Modo">
+              <button id="t-big" data-m="big" aria-pressed="false">
+                Letras
+              </button>
+              <button id="t-box" data-m="box" aria-pressed="false">
+                Faixa
+              </button>
+              <button id="t-tpl" data-m="tpl" aria-pressed="true">
+                Modelos
+              </button>
+              <button id="t-img" data-m="img" aria-pressed="false">
+                Imagem
+              </button>
+              <button id="t-my" data-m="my" aria-pressed="false">Salvos</button>
+            </div>
+
+            <div id="f-text" class="hide">
+              <label for="txt">Texto</label>
+              <input type="text" id="txt" value="bora jogar" maxlength="200" />
+              <p class="hint" id="h-big">
+                Cabem umas 5 letras grandes por linha; o resto desce sozinho.
+              </p>
+            </div>
+
+            <div id="f-tpl">
+              <label for="tpl">Modelo</label>
+              <select id="tpl"></select>
+              <label for="ttop" id="lt-top">Texto de cima</label>
+              <textarea
+                id="ttop"
+                rows="2"
+                placeholder="Pode usar várias linhas (Enter)"
+              ></textarea>
+              <div id="w-mid">
+                <label for="tmid" id="lt-mid">Texto grande</label
+                ><input type="text" id="tmid" maxlength="40" />
+              </div>
+              <div id="w-art">
+                <label for="tart">Desenho</label
+                ><select id="tart"></select>
+              </div>
+              <div id="w-pct">
+                <label for="tpct">Progresso: <span id="tpctv"></span></label
+                ><input type="range" id="tpct" min="0" max="100" value="99" />
+              </div>
+              <label for="tbot" id="lt-bot">Texto de baixo</label>
+              <textarea
+                id="tbot"
+                rows="2"
+                placeholder="Pode usar várias linhas (Enter)"
+              ></textarea>
+              <p class="hint">
+                Tudo é editável: apague, troque ou adicione linhas com Enter.
+                Deixe vazio pra esconder.
+              </p>
+            </div>
+
+            <div id="f-img" class="hide">
+              <label for="imgf">Imagem</label>
+              <label class="drop" id="drop" for="imgf"
+                ><span id="dropt"
+                  >Toque pra escolher ou arraste uma imagem aqui</span
+                ><input type="file" id="imgf" accept="image/*"
+              /></label>
+              <label for="thr">Claro / escuro: <span id="thrv"></span></label>
+              <input type="range" id="thr" min="0" max="255" value="128" />
+              <div class="row">
+                <div>
+                  <label for="istyle">Estilo</label
+                  ><select id="istyle">
+                    <option value="half">Detalhado (▀ ▄ █)</option>
+                    <option value="full">Simples (só █)</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="ih">Altura</label
+                  ><select id="ih">
+                    <option value="1">Normal</option>
+                    <option value="0.8">Mais baixa</option>
+                    <option value="1.25">Mais alta</option>
+                  </select>
+                </div>
+              </div>
+              <label class="chk"
+                ><input type="checkbox" id="inv" /> Inverter (claro vira
+                bloco)</label
+              >
+              <label class="chk"
+                ><input type="checkbox" id="dith" /> Pontilhado (bom pra
+                fotos)</label
+              >
+              <p class="hint">
+                Melhor com desenhos simples, logos ou silhuetas de fundo liso.
+              </p>
+            </div>
+
+            <div id="f-my" class="hide">
+              <label for="myname">Nome</label>
+              <input
+                type="text"
+                id="myname"
+                maxlength="40"
+                placeholder="ex: Trem do -20 RR"
+              />
+              <label for="myart">Cole a arte aqui</label>
+              <textarea
+                id="myart"
+                rows="6"
+                placeholder="Cole a arte do jeito que você manda no chat"
+              ></textarea>
+              <button
+                class="copy"
+                id="mysave"
+                style="margin-top: 12px; width: 100%"
+              >
+                Salvar nos meus modelos
+              </button>
+              <p class="hint">Fica salvo só neste navegador.</p>
+            </div>
+
+            <div id="f-game">
+              <label>Vai mandar onde?</label>
+              <div class="chips" id="games">
+                <button data-w="26" aria-pressed="true">Valorant</button
+                ><button data-w="25" aria-pressed="false">
+                  Chat do LoL (cliente)
+                </button>
+              </div>
+            </div>
+            <div id="f-lolp" class="hide">
+              <label for="lnickgame"
+                >Vai mandar no privado pra quem está na partida? Seu
+                nick:</label
+              >
+              <input
+                type="text"
+                id="lnickgame"
+                maxlength="40"
+                placeholder="ex: Seu Nick#TAG"
+              />
+              <div class="row">
+                <div>
+                  <label for="ladj">Ajuste fino</label
+                  ><input
+                    type="number"
+                    id="ladj"
+                    value="0"
+                    min="-20"
+                    max="20"
+                  />
+                </div>
+                <div></div>
+              </div>
+              <p class="hint">
+                Na partida, o jogo coloca o seu nick antes da mensagem e empurra
+                a 1ª linha. Com o nick preenchido, o gerador completa essa linha
+                pra arte começar certinha embaixo. Se ainda sair torto, mexa no
+                ajuste fino (+1 ou -1). Deixe vazio pra mandar no cliente.
+              </p>
+            </div>
+            <div class="row" id="f-opts">
+              <div>
+                <label for="w">Largura da linha</label
+                ><input type="number" id="w" value="26" min="10" max="60" />
+              </div>
+              <div>
+                <label for="fill">Preenchimento</label
+                ><select id="fill">
+                  <option>░</option>
+                  <option>▒</option>
+                  <option>▓</option>
+                  <option>─</option>
+                  <option value="&#8203;">nada</option>
+                </select>
+              </div>
+            </div>
+            <div class="row" id="f-opts2">
+              <div>
+                <label for="parts">Linhas por mensagem</label
+                ><input type="number" id="parts" value="0" min="0" max="60" />
+              </div>
+              <div>
+                <label for="caps">Letras</label
+                ><select id="caps">
+                  <option value="up">MAIÚSCULAS</option>
+                  <option value="keep">Como escrevi</option>
+                </select>
+              </div>
+            </div>
+            <p class="hint">
+              Linhas por mensagem: 0 manda tudo junto. Se o chat cortar, use 6
+              ou 8.
+            </p>
+            <label class="chk" id="f-pad"
+              ><input type="checkbox" id="pad" checked /> Linha vazia em cima e
+              embaixo</label
+            >
+          </section>
+
+          <section class="glass out sp" aria-live="polite">
+            <h3>Como fica no chat</h3>
+            <p class="meta" id="meta"></p>
+            <div id="parts-out"></div>
+            <p class="hint">
+              A prévia usa uma fonte parecida com a do jogo. Se alguma linha
+              sair torta, diminua a largura em 1 ou 2.
+            </p>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec" id="recursos">
+      <div class="wrap">
+        <div class="sec-h rv">
+          <span class="eyebrow"><i></i>Recursos</span>
+          <h2>Tudo que a zoeira <span class="gold">precisa</span>.</h2>
+          <p>Cinco jeitos de criar, sempre na medida do chat.</p>
+        </div>
+        <div class="bento">
+          <article class="glass sp rv c4">
+            <pre id="b-big"></pre>
+            <div>
+              <h3>Letras grandes</h3>
+              <p>
+                Qualquer frase vira letreiro em blocos, quebrando as linhas
+                sozinho.
+              </p>
+            </div>
+          </article>
+          <article class="glass sp rv c2">
+            <pre>
+▇▇▇▇▇▇▇▇▇▢ 99%
+ERRO FATAL</pre>
+            <div>
+              <h3>Dezenas de modelos</h3>
+              <p>
+                Trash talk, zoeira leve e elogios. Tudo editável, linha por
+                linha.
+              </p>
+            </div>
+          </article>
+          <article class="glass sp rv c2">
+            <pre>
+░▄▄██████▄▄░
+▄█████░░████▄
+▀▀███████▀▀░</pre>
+            <div>
+              <h3>Imagem em blocos</h3>
+              <p>Mande um desenho ou logo e ele vira ASCII.</p>
+            </div>
+          </article>
+          <article class="glass sp rv c2">
+            <pre>
+★ Trem -20 RR
+★ Zoeira do Ruan
+★ GG time</pre>
+            <div>
+              <h3>Seus modelos</h3>
+              <p>Salve as artes favoritas pra copiar na hora.</p>
+            </div>
+          </article>
+          <article class="glass sp rv c2">
+            <pre>
+░░░░ 26 ░░░░
+░░░░░░░░░░░░</pre>
+            <div>
+              <h3>Prévia real</h3>
+              <p>Linhas de 26 caracteres, do jeito que o jogo mostra.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec" id="como">
+      <div class="wrap">
+        <div class="sec-h rv">
+          <span class="eyebrow"><i></i>Como usar</span>
+          <h2>Três passos. <span class="gold">Zero</span> esforço.</h2>
+        </div>
+        <div class="steps">
+          <article class="glass sp rv">
+            <span class="n">1</span>
+            <h3>Crie</h3>
+            <p>Escreva a frase, escolha um modelo ou mande uma imagem.</p>
+          </article>
+          <article class="glass sp rv">
+            <span class="n">2</span>
+            <h3>Copie</h3>
+            <p>Um clique no botão dourado e a arte já está pronta pra colar.</p>
+          </article>
+          <article class="glass sp rv">
+            <span class="n">3</span>
+            <h3>Mande com moderação</h3>
+            <p>
+              Cole no all chat no fim da rodada. Uma arte por vez, sem spam.
+              Personalize à vontade, mas com cautela pra não levar punição.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec" id="lol">
+      <div class="wrap">
+        <div class="sec-h rv">
+          <span class="eyebrow"><i></i>Gerador LoL</span>
+          <h2>Zoeira no <span class="gold">LoL</span> também.</h2>
+          <p>
+            Artes testadas no chat do LoL: linhas de 25 caracteres e no máximo
+            200 caracteres por mensagem, então tudo aqui cabe em até 7 linhas.
+          </p>
+        </div>
+        <div class="lol-tabs rv" role="group" aria-label="Seção do LoL">
+          <button data-l="asc" aria-pressed="true">ASCII para Lobby</button>
+          <button data-l="priv" aria-pressed="false">
+            ASCII para Privado (in-game)
+          </button>
+          <button data-l="emo" aria-pressed="false">
+            Artes com emotes (lobby)
+          </button>
+          <button data-l="meme" aria-pressed="false">Chats rápidos</button>
+          <button data-l="tips" aria-pressed="false">Dicas da partida</button>
+        </div>
+
+        <div id="l-asc" class="meme rv">
+          <section class="glass sp" aria-label="Opções do ASCII do LoL">
+            <label>Tipo</label>
+            <div class="chips" id="lak">
+              <button data-k="tpl" aria-pressed="true">Modelo</button
+              ><button data-k="big" aria-pressed="false">Letras grandes</button>
+            </div>
+            <div id="la-tplw" class="hide">
+              <label for="la-tpl">Modelo (só os que cabem no LoL)</label
+              ><select id="la-tpl"></select>
+            </div>
+            <div id="la-bigw">
+              <label for="la-big">Texto grande</label
+              ><input type="text" id="la-big" maxlength="12" value="GG" />
+              <p class="hint">
+                Cabem umas 5 letras. Mais que isso desce pra outra linha e ocupa
+                mais espaço.
+              </p>
+            </div>
+            <label for="la-top">Texto de cima</label
+            ><input type="text" id="la-top" maxlength="23" value="BORA JOGAR" />
+            <label for="la-bot">Texto de baixo</label
+            ><input type="text" id="la-bot" maxlength="23" value="gg wp" />
+            <div id="la-privw" class="hide">
+              <label for="la-nick">Seu nick no jogo</label
+              ><input
+                type="text"
+                id="la-nick"
+                maxlength="40"
+                placeholder="ex: Seu Nick#TAG"
+              />
+              <div class="row">
+                <div>
+                  <label for="la-adj">Ajuste fino</label
+                  ><input
+                    type="number"
+                    id="la-adj"
+                    value="0"
+                    min="-20"
+                    max="20"
+                  />
+                </div>
+                <div></div>
+              </div>
+              <p class="hint">
+                Mande pelo chat do cliente, no privado, pra um amigo que está na
+                partida. Na partida o jogo coloca o seu nick antes da mensagem,
+                e o gerador completa essa linha pra arte começar certinha. Se a
+                1ª linha sair torta, mexa no ajuste fino.
+              </p>
+            </div>
+            <p class="hint" id="la-hint">
+              Cole no chat do grupo, da seleção de campeões ou do pós-jogo.
+            </p>
+          </section>
+          <section class="glass sp" aria-live="polite">
+            <div class="part-h">
+              <b id="la-meta"></b
+              ><button class="copy" id="la-copy">Copiar</button>
+            </div>
+            <div class="chat lolchat"><pre id="la-pre"></pre></div>
+            <p class="warn hide" id="la-warn"></p>
+          </section>
+        </div>
+
+        <div id="l-emo" class="hide">
+          <div class="glass sp" style="margin-bottom: 16px">
+            <h3 style="font-size: 22px; font-weight: 600; margin-bottom: 4px">
+              Monte sua cara
+            </h3>
+            <p class="hint" style="margin: 0 0 6px">
+              Escolha os olhos, a boca e o jeito. Tipo 👁👄👁.
+            </p>
+            <div class="row face4">
+              <div>
+                <label for="fe">Olhos</label
+                ><select id="fe"></select>
+              </div>
+              <div>
+                <label for="fm">Boca</label
+                ><select id="fm"></select>
+              </div>
+              <div>
+                <label for="ff">Jeito</label
+                ><select id="ff"></select>
+              </div>
+              <div>
+                <label for="fxt">Extra</label
+                ><select id="fxt"></select>
+              </div>
+            </div>
+            <div class="mrow">
+              <div
+                class="bubble"
+                style="flex: 1; min-height: 80px; font-size: 30px"
+              >
+                <span id="fout"></span>
+              </div>
+            </div>
+            <div class="mrow">
+              <button class="copy" id="fcopy">Copiar</button
+              ><button class="del" id="frand">Aleatório</button>
+            </div>
+          </div>
+          <div class="glass sp">
+            <div class="chips" id="ecats"></div>
+            <ul class="plist" id="elist"></ul>
+            <p class="hint" style="margin-top: 14px">
+              Pra colar no chat do lobby, da seleção de campeões e do pós-jogo.
+              Dentro da partida os emojis não aparecem.
+            </p>
+          </div>
+        </div>
+
+        <div id="l-meme" class="meme hide">
+          <section class="glass sp" aria-label="Opções do gerador de memes">
+            <label>Situação</label>
+            <div class="chips" id="lcats"></div>
+            <div class="row" style="margin-top: 4px">
+              <div>
+                <label for="lnick">Nick do alvo</label
+                ><input
+                  type="text"
+                  id="lnick"
+                  maxlength="24"
+                  placeholder="ex: Nick do amigo"
+                />
+              </div>
+              <div>
+                <label for="lchamp">Campeão</label
+                ><input
+                  type="text"
+                  id="lchamp"
+                  maxlength="24"
+                  placeholder="ex: Yasuo"
+                />
+              </div>
+            </div>
+            <label class="chk"
+              ><input type="checkbox" id="lkao" /> Colocar um carinha no final (
+              ͡° ͜ʖ ͡°)</label
+            >
+            <label style="margin-top: 18px">Carinhas pra copiar</label>
+            <div class="kao" id="kaos"></div>
+            <p class="hint">
+              Funciona no chat da seleção de campeões e no pós-jogo. Dentro da
+              partida o LoL não aceita colar.
+            </p>
+          </section>
+          <section class="glass sp" aria-live="polite">
+            <div class="bubble" id="lbub"><span id="ltxt"></span></div>
+            <div class="mrow">
+              <button class="copy" id="lcopy">Copiar</button
+              ><button class="del" id="lrand">Sortear outra</button>
+              <p class="meta" id="lcount"></p>
+            </div>
+            <ul class="plist" id="lplist"></ul>
+          </section>
+        </div>
+
+        <div id="l-tips" class="tips hide">
+          <article class="glass sp wide">
+            <span class="ic">!</span>
+            <h3>Primeiro: ative o all chat</h3>
+            <p>
+              Ele vem desligado quando você instala o jogo. Nas configurações,
+              marque
+              <b>Show [All] Chat (Matched Games)</b>. Na partida,
+              <b>Shift + Enter</b> abre o chat já com <code>/all</code> pra
+              falar com todo mundo.
+            </p>
+          </article>
+          <article class="glass sp">
+            <span class="ic">1</span>
+            <h3>Emote em cima do corpo</h3>
+            <p>
+              Matou? Para em cima e manda um destes no chat. É o clássico do
+              clássico.
+            </p>
+            <div class="cmd">
+              <code>/laugh</code><code>/dance</code><code>/taunt</code
+              ><code>/joke</code>
+            </div>
+          </article>
+          <article class="glass sp">
+            <span class="ic">2</span>
+            <h3>Maestria e roda de emotes</h3>
+            <p>
+              Mostre o emblema de maestria ou um emote da roda logo depois do
+              abate. Na partida eles funcionam, mesmo sem emoji no chat.
+            </p>
+          </article>
+          <article class="glass sp">
+            <span class="ic">3</span>
+            <h3>O famoso "?"</h3>
+            <p>
+              Flash errado, morte pra torre, dragão entregue: um "?" no all chat
+              diz tudo. Uma vez só, sem spam de ping.
+            </p>
+          </article>
+          <article class="glass sp">
+            <span class="ic">4</span>
+            <h3>Agradecimento irônico</h3>
+            <p>
+              Roubou o Barão ou o dragão? Digite "obrigado pelo buff kkkk" ou
+              "valeu pelo dragão, mano".
+            </p>
+          </article>
+          <article class="glass sp">
+            <span class="ic">5</span>
+            <h3>Recall de luxo</h3>
+            <p>
+              Ganhou a lane? Dê recall bem na frente do inimigo, de preferência
+              com aquele recall bonito de skin.
+            </p>
+          </article>
+          <article class="glass sp">
+            <span class="ic">6</span>
+            <h3>Ward na casa dele</h3>
+            <p>
+              Sentinela dentro do jungle inimigo, no camp favorito dele. No fim:
+              "gostou da decoração?".
+            </p>
+          </article>
+          <article class="glass sp wide">
+            <span class="ic">7</span>
+            <h3>Frases curtas pra digitar rapidinho</h3>
+            <p>Como não dá pra colar, o segredo é ser curto:</p>
+            <div class="cmd">
+              <code>?</code><code>jungle diff</code><code>ff 15?</code
+              ><code>cadê o flash?</code><code>achei que era bot</code
+              ><code>volta pra base que tá feio</code><code>gg ez kkk</code
+              ><code>obrigado pelo ouro</code>
+            </div>
+            <p style="margin-top: 12px">
+              Zoar pode, xingar e spammar dá punição. Use com moderação.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="join">
+      <div class="wrap">
+        <div class="glass sp rv">
+          <img
+            src="/assets/img/logo-lg.webp"
+            alt="Logo do Bora Jogar: dragão dourado sob um céu estrelado"
+          />
+          <div>
+            <h2>Entre no <span class="gold">Reino</span> do Bora Jogar.</h2>
+            <p>
+              Respeito, diversão, união e evolução. O Rion e a galera do Bora
+              Jogar estão te esperando no Discord.
+            </p>
+          </div>
+          <div class="cta">
+            <a
+              class="btn mag"
+              href="https://discord.com/invite/uwJ9pJM4Wn"
+              target="_blank"
+              rel="noopener"
+              >Entrar no Discord</a
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+    <footer>
+      <div class="wrap btg-links">
+        <a href="/reino.html">O Reino</a><a href="/equipe.html">Equipe</a
+        ><a href="/geradores.html">Geradores</a
+        ><a href="/conquistas.html">Conquistas</a
+        ><a href="/privacidade.html">Privacidade</a>
+      </div>
+      <div class="wrap">
+        <span
+          >Ferramentas de <b style="color: var(--gold)">Rion</b> ·
+          <a href="/fundadores.html">Fundadores</a> · Bora Jogar ·
+          <a href="/" style="color: inherit">Início</a> ·
+          <a href="/ferramentas.html" style="color: inherit">Ferramentas</a> ·
+          <a href="/comunidade.html" style="color: inherit">Comunidade</a> ·
+          <a href="/termos.html" style="color: inherit">Termos</a>. Use com
+          moderação.</span
+        ><span
+          >Projeto de fã, sem ligação com a Riot Games.
+          <button
+            id="egg-star"
+            class="egghint"
+            aria-label="Segredo"
+            style="
+              background: none;
+              border: 0;
+              color: var(--gold);
+              cursor: pointer;
+              padding: 4px 6px;
+              font-size: 15px;
+            "
+          >
+            ✦
+          </button></span
+        >
+      </div>
+    </footer>
+
+    <!-- núcleo: o mesmo em todas as páginas, nesta ordem -->
+    <script src="/assets/js/nucleo/base.js"></script>
+    <script src="/assets/js/nucleo/conta.js"></script>
+    <script src="/assets/js/nucleo/sons.js"></script>
+    <script src="/assets/js/nucleo/efeitos.js"></script>
+    <script src="/assets/js/nucleo/ceu.js"></script>
+    <script src="/assets/js/nucleo/menu-celular.js"></script>
+    <script src="/assets/js/nucleo/segredos.js"></script>
+    <script src="/assets/js/gerador/texto.js"></script>
+    <script src="/assets/js/gerador/modelos.js"></script>
+    <script src="/assets/js/gerador/motor.js"></script>
+    <script src="/assets/js/gerador/app.js"></script>
+    <script src="/assets/js/gerador/pagina.js"></script>
+    <script src="/assets/js/gerador/lol-frases.js"></script>
+    <script src="/assets/js/gerador/lol-ascii.js"></script>
+    <script src="/assets/js/gerador/emotes.js"></script>
+  </body>
+</html>

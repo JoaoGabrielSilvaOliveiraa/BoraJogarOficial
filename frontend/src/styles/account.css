@@ -1,0 +1,166 @@
+.access {
+  display: grid;
+  grid-template-columns: 1fr minmax(360px, 460px);
+  align-items: center;
+  gap: clamp(2rem, 7vw, 7.5rem);
+  padding-block: clamp(3rem, 6vw, 6rem);
+  max-width: 1030px;
+  min-height: 72vh;
+}
+.access-art {
+  text-align: center;
+}
+.access-art .kicker,
+.legal .kicker {
+  justify-content: center;
+}
+.access-art img {
+  max-height: 19rem;
+  width: 100%;
+  object-fit: contain;
+  filter: drop-shadow(0 0 55px #406bbc49);
+}
+.access-art p {
+  margin: 1rem auto;
+  max-width: 365px;
+  line-height: 1.7;
+}
+.access h1 {
+  font-size: clamp(1.8rem, 3.5vw, 2.4rem);
+  letter-spacing: -0.04em;
+  margin-bottom: 1.4rem;
+}
+.access .glass {
+  padding: clamp(1.25rem, 3vw, 2.2rem);
+  box-shadow: 0 22px 70px #0004;
+}
+.access p,
+.legal p,
+.admin p {
+  line-height: 1.7;
+  color: var(--muted);
+}
+.access .btn {
+  width: 100%;
+  margin-top: 1.25rem;
+}
+.access .switch {
+  text-align: center;
+  margin-top: 1rem;
+  font-size: 0.94rem;
+}
+.access .chk {
+  display: flex;
+  align-items: baseline;
+  gap: 0.5rem;
+  line-height: 1.6;
+  font-size: 0.92rem;
+}
+.access [role="alert"] {
+  color: #ffabab;
+  margin-top: 1rem;
+}
+.auth-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  margin-top: 1rem;
+  font-size: 0.9rem;
+}
+.auth-row label.chk,
+article .auth-row {
+  margin: 0;
+}
+.legal h2 {
+  margin: 2.1rem 0 0.7rem;
+  font-size: 1.55rem;
+}
+.admin .actions {
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-top: 1rem;
+}
+.metrics {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(115px, 1fr));
+  gap: 0.8rem;
+  margin: 1.6rem 0;
+}
+.metrics .glass {
+  display: grid;
+  text-align: center;
+  font-size: 0.94rem;
+  padding: 1.2rem 0.6rem;
+}
+.metrics strong {
+  font-size: 2rem;
+  font-family: var(--head);
+}
+.activity article,
+.recovery {
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--edge);
+  font-size: 0.95rem;
+}
+.editor code {
+  display: block;
+  color: var(--muted);
+  font-size: 0.9rem;
+  margin: 0.6rem 0;
+  overflow-wrap: anywhere;
+}
+.editor .recovery code {
+  color: var(--gold);
+  font-size: 1rem;
+  user-select: all;
+}
+.editor details {
+  margin: 0.8rem 0;
+}
+.editor summary {
+  cursor: pointer;
+  color: var(--gold);
+}
+.admin .chips,
+.footer {
+  flex-wrap: wrap;
+}
+.admin .chips button {
+  white-space: normal;
+}
+@media (max-width: 800px) {
+  .access {
+    grid-template-columns: minmax(0, 1fr);
+    max-width: 465px;
+    padding-block: 2rem;
+    gap: 1.4rem;
+  }
+  .access-art {
+    order: 2;
+  }
+  .access-art :is(img, .kicker, h2, p) {
+    display: none;
+  }
+  .admin .actions {
+    flex-direction: row;
+  }
+  .editor h1 {
+    overflow-wrap: anywhere;
+  }
+  .admin .chips {
+    display: flex;
+    overflow: visible;
+  }
+}
+@media (max-width: 760px) {
+  .footer {
+    gap: 0.5rem 1.25rem;
+  }
+  .footer > div,
+  .footer > span {
+    flex-basis: 100%;
+  }
+}

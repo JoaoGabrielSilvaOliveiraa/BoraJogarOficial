@@ -1,0 +1,4 @@
+{
+  "dotnet.defaultSolution": "backend/BeyondTheGame.sln",
+  "files.exclude": { "**/bin": true, "**/obj": true, "**/node_modules": true }
+}

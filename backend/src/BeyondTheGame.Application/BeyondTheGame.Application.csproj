@@ -1,0 +1,5 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <ProjectReference Include="../BeyondTheGame.Domain/BeyondTheGame.Domain.csproj" />
+  </ItemGroup>
+</Project>

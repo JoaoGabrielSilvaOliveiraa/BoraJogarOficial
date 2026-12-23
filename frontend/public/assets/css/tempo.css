@@ -1,0 +1,203 @@
+/* Loaded only when a time stop is triggered. Pausing preserves the animation phase. */
+html.btg-time-stop body :not(#btg-zw, #btg-zw *, #segredo, #segredo *, .snd),
+html.btg-time-stop body *::before,
+html.btg-time-stop body *::after {
+  animation-play-state: paused !important;
+}
+
+#btg-zw {
+  --zw-size: min(45vmin, 370px);
+  --zw-r: 0px;
+  --zw-strength: 0;
+  position: fixed;
+  inset: 0;
+  z-index: 58;
+  overflow: hidden;
+  display: grid;
+  place-items: center;
+  pointer-events: none;
+  user-select: none;
+  color: #ffe6a2;
+}
+
+#btg-zw > div,
+#btg-zw .zw-ripple > div {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+#btg-zw::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  opacity: var(--zw-shade, 0);
+  background: radial-gradient(
+    ellipse 56% 23% at center,
+    #030209f5 8%,
+    #030209bd 48%,
+    transparent
+  );
+}
+#btg-zw .zw-frozen {
+  opacity: 0;
+  background: radial-gradient(
+    ellipse at center,
+    #08080c9e,
+    #0a0d1899 35%,
+    #08091160 66%,
+    #050712b5
+  );
+  -webkit-backdrop-filter: grayscale(1) contrast(1.15);
+  backdrop-filter: grayscale(1) contrast(1.15);
+}
+#btg-zw .zw-refraction {
+  backdrop-filter: url("#zw-lens");
+}
+#btg-zw .zw-negative {
+  -webkit-backdrop-filter: invert(1) hue-rotate(195deg) saturate(1.95);
+  backdrop-filter: invert(1) hue-rotate(195deg) saturate(1.95);
+  mask-image: radial-gradient(
+    circle,
+    transparent calc(var(--zw-r) * 0.75),
+    black calc(var(--zw-r) * 0.94),
+    black var(--zw-r),
+    transparent calc(var(--zw-r) * 1.12)
+  );
+  opacity: calc(var(--zw-strength) * 0.64);
+}
+#btg-zw .zw-ring {
+  opacity: var(--zw-strength);
+  background: radial-gradient(
+    circle,
+    transparent calc(var(--zw-r) * 0.58),
+    #6140ac44 calc(var(--zw-r) * 0.79),
+    #594b9700 calc(var(--zw-r) * 0.83),
+    #e8c07c5c calc(var(--zw-r) * 0.88),
+    #ffe8accc calc(var(--zw-r) * 0.884),
+    #2b124200 calc(var(--zw-r) * 0.9),
+    #f7a5334a calc(var(--zw-r) - 10px),
+    #fff3d9 calc(var(--zw-r) - 2px),
+    #fce7a8 var(--zw-r),
+    #ffc5297a calc(var(--zw-r) + 4px),
+    #8e58e168 calc(var(--zw-r) + 13px),
+    transparent calc(var(--zw-r) + 60px)
+  );
+}
+#btg-zw .zw-watch,
+#btg-zw .zw-title {
+  margin: auto;
+  opacity: 0;
+  width: max-content;
+  height: max-content;
+  will-change: transform, opacity;
+}
+#btg-zw .zw-watch {
+  width: var(--zw-size);
+  height: var(--zw-size);
+  filter: drop-shadow(0 16px 22px #030209cc) drop-shadow(0 0 21px #ffc15248);
+}
+#btg-zw .zw-dial {
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+#btg-zw .zw-hands {
+  filter: drop-shadow(0px 3px 2px #080204);
+}
+#btg-zw .zw-title {
+  font:
+    700 clamp(28px, 7.7vmin, 90px)/1.05 Georgia,
+    "Times New Roman",
+    serif;
+  text-align: center;
+  letter-spacing: 0.06em;
+  color: #ffe5a2;
+  filter: drop-shadow(0 2px 1px #1a0e00) drop-shadow(0 3px 12px #000)
+    drop-shadow(0 0 30px #10090b);
+  translate: 0 calc((var(--zw-size) * 0.6 + 0.5em) * var(--zw-rise, 1));
+  scale: calc(1 - 0.39 * var(--zw-rise, 1));
+}
+#btg-zw .zw-title span {
+  display: block;
+  background: linear-gradient(
+    #fffae4 6%,
+    #ffe39d 40%,
+    #db972d 59%,
+    #ffdf96 83%,
+    #fff7bc
+  );
+  color: transparent;
+  -webkit-background-clip: text;
+  background-clip: text;
+  white-space: nowrap;
+}
+#btg-zw .zw-title:after {
+  display: block;
+  content: "";
+  width: 85%;
+  margin: 0.15em auto 0;
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    #f7bd56 25%,
+    #ffebba 50%,
+    #f7bd56 75%,
+    transparent
+  );
+}
+@media (max-aspect-ratio: 4/5) {
+  #btg-zw {
+    --zw-size: min(67vw, 43vh);
+  }
+  #btg-zw .zw-title {
+    font-size: 10vw;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  #btg-zw .zw-ripple {
+    display: none;
+  }
+}
+
+/* The counter uses the same frozen backdrop and return wave. */
+#btg-zw .rr-stage {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+#btg-zw .rr-title {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  opacity: 0;
+  font:
+    900 min(9vw, 11vh, 116px)/1 Sora,
+    Inter,
+    sans-serif;
+  white-space: nowrap;
+  letter-spacing: -0.065em;
+  padding: 0.07em 0.15em 0.14em;
+  color: #160821;
+  -webkit-text-stroke: 0.078em #160821;
+  filter: drop-shadow(0.025em 0.05em 0 #bc3b20)
+    drop-shadow(0.035em 0.055em 0 #13061c) drop-shadow(0 0.07em 0.13em #0e020e);
+}
+#btg-zw .rr-title::after {
+  position: absolute;
+  inset: 0;
+  content: attr(data-label);
+  padding: inherit;
+  -webkit-text-stroke: 0;
+  background: linear-gradient(
+    #fffde9 5%,
+    #fff2a5 35%,
+    #ffc32e 53%,
+    #ff7a1c 77%,
+    #fff691 92%
+  );
+  color: transparent;
+  background-clip: text;
+  -webkit-background-clip: text;
+}
